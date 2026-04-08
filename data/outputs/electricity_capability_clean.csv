@@ -1,0 +1,2353 @@
+period,state_id,state_description,energy_source_id,energy_source_description,capability,capability_units
+2023,WI,Wisconsin,SOL,Solar,1442.6,megawatts
+2023,WI,Wisconsin,SOLPV,Solar - PV,1442.6,megawatts
+2023,WI,Wisconsin,WND,Wind,636.5,megawatts
+2023,WI,Wisconsin,WOO,Wood,124.6,megawatts
+2023,WI,Wisconsin,ALL,All,2140.9,megawatts
+2023,WI,Wisconsin,BAT,Battery,0.3,megawatts
+2023,WI,Wisconsin,COL,Coal,41.6,megawatts
+2023,WI,Wisconsin,HYC,Hydroelectric,41.8,megawatts
+2023,WI,Wisconsin,NG,Natural Gas,204.0,megawatts
+2023,WI,Wisconsin,NGCC,Natural Gas - CC,51.9,megawatts
+2023,WI,Wisconsin,NGGT,Natural Gas - GT,21.1,megawatts
+2023,WI,Wisconsin,NGIC,Natural Gas - IC,3.0,megawatts
+2023,WI,Wisconsin,NGST,Natural Gas - ST,128.0,megawatts
+2023,WI,Wisconsin,NUC,Nuclear,1186.6,megawatts
+2023,AK,Alaska,ALL,All,2606.5,megawatts
+2023,AK,Alaska,BAT,Battery,91.7,megawatts
+2023,AK,Alaska,COL,Coal,97.1,megawatts
+2023,AK,Alaska,HYC,Hydroelectric,431.0,megawatts
+2023,AK,Alaska,NG,Natural Gas,1236.6,megawatts
+2023,AK,Alaska,NGCC,Natural Gas - CC,374.6,megawatts
+2023,AK,Alaska,NGGT,Natural Gas - GT,687.6,megawatts
+2023,AK,Alaska,NGIC,Natural Gas - IC,174.4,megawatts
+2023,AK,Alaska,OT,Other,2.9,megawatts
+2023,AK,Alaska,PET,Petroleum,706.4,megawatts
+2023,AK,Alaska,PETGT,Petroleum - GT,237.0,megawatts
+2023,AK,Alaska,PETIC,Petroleum - IC,418.4,megawatts
+2023,AK,Alaska,PETOTH,Petroleum - OTH,51.0,megawatts
+2023,AK,Alaska,SOL,Solar,1.7,megawatts
+2023,AK,Alaska,SOLPV,Solar - PV,1.7,megawatts
+2023,AK,Alaska,WND,Wind,39.1,megawatts
+2023,AK,Alaska,ALL,All,214.5,megawatts
+2023,AK,Alaska,COL,Coal,70.8,megawatts
+2023,AK,Alaska,HYC,Hydroelectric,45.2,megawatts
+2023,AK,Alaska,NG,Natural Gas,20.9,megawatts
+2023,AK,Alaska,NGGT,Natural Gas - GT,20.9,megawatts
+2023,AK,Alaska,OBM,Other Biomass,7.0,megawatts
+2023,AK,Alaska,PET,Petroleum,44.7,megawatts
+2023,AK,Alaska,PETIC,Petroleum - IC,44.7,megawatts
+2023,AK,Alaska,SOL,Solar,6.0,megawatts
+2023,AK,Alaska,SOLPV,Solar - PV,6.0,megawatts
+2023,AK,Alaska,WND,Wind,19.9,megawatts
+2023,AK,Alaska,ALL,All,2821.0,megawatts
+2023,AK,Alaska,BAT,Battery,91.7,megawatts
+2023,AK,Alaska,COL,Coal,167.9,megawatts
+2023,AK,Alaska,HYC,Hydroelectric,476.2,megawatts
+2023,AK,Alaska,NG,Natural Gas,1257.5,megawatts
+2023,AK,Alaska,NGCC,Natural Gas - CC,374.6,megawatts
+2023,AK,Alaska,NGGT,Natural Gas - GT,708.5,megawatts
+2023,AK,Alaska,NGIC,Natural Gas - IC,174.4,megawatts
+2023,AK,Alaska,OT,Other,2.9,megawatts
+2023,AK,Alaska,OBM,Other Biomass,7.0,megawatts
+2023,AK,Alaska,PET,Petroleum,751.1,megawatts
+2023,AK,Alaska,PETGT,Petroleum - GT,237.0,megawatts
+2023,AK,Alaska,PETIC,Petroleum - IC,463.1,megawatts
+2023,AK,Alaska,PETOTH,Petroleum - OTH,51.0,megawatts
+2023,AK,Alaska,SOL,Solar,7.7,megawatts
+2023,AK,Alaska,SOLPV,Solar - PV,7.7,megawatts
+2023,AK,Alaska,WND,Wind,59.0,megawatts
+2023,AL,Alabama,ALL,All,22950.0,megawatts
+2023,AL,Alabama,COL,Coal,4728.0,megawatts
+2023,AL,Alabama,HYC,Hydroelectric,3291.8,megawatts
+2023,AL,Alabama,NG,Natural Gas,9425.9,megawatts
+2023,AL,Alabama,NGCC,Natural Gas - CC,4476.6,megawatts
+2023,AL,Alabama,NGGT,Natural Gas - GT,3143.2,megawatts
+2023,AL,Alabama,NGOTH,Natural Gas - OTH,110.0,megawatts
+2023,AL,Alabama,NGST,Natural Gas - ST,1696.1,megawatts
+2023,AL,Alabama,NUC,Nuclear,5452.7,megawatts
+2023,AL,Alabama,PET,Petroleum,33.6,megawatts
+2023,AL,Alabama,PETGT,Petroleum - GT,16.0,megawatts
+2023,AL,Alabama,PETIC,Petroleum - IC,17.6,megawatts
+2023,AL,Alabama,SOL,Solar,18.0,megawatts
+2023,AL,Alabama,SOLPV,Solar - PV,18.0,megawatts
+2023,AL,Alabama,ALL,All,8147.3,megawatts
+2023,AL,Alabama,BAT,Battery,1.0,megawatts
+2023,AL,Alabama,NG,Natural Gas,6937.5,megawatts
+2023,AL,Alabama,NGCC,Natural Gas - CC,6695.6,megawatts
+2023,AL,Alabama,NGGT,Natural Gas - GT,164.6,megawatts
+2023,AL,Alabama,NGST,Natural Gas - ST,77.3,megawatts
+2023,AL,Alabama,OBM,Other Biomass,6.4,megawatts
+2023,AL,Alabama,PET,Petroleum,9.0,megawatts
+2023,AL,Alabama,PETIC,Petroleum - IC,9.0,megawatts
+2023,AL,Alabama,SOL,Solar,583.1,megawatts
+2023,AL,Alabama,SOLPV,Solar - PV,583.1,megawatts
+2023,AL,Alabama,WOO,Wood,610.3,megawatts
+2023,AL,Alabama,ALL,All,31097.3,megawatts
+2023,AL,Alabama,BAT,Battery,1.0,megawatts
+2023,AL,Alabama,COL,Coal,4728.0,megawatts
+2023,AL,Alabama,HYC,Hydroelectric,3291.8,megawatts
+2023,AL,Alabama,NG,Natural Gas,16363.4,megawatts
+2023,AL,Alabama,NGCC,Natural Gas - CC,11172.2,megawatts
+2023,AL,Alabama,NGGT,Natural Gas - GT,3307.8,megawatts
+2023,AL,Alabama,NGOTH,Natural Gas - OTH,110.0,megawatts
+2023,AL,Alabama,NGST,Natural Gas - ST,1773.4,megawatts
+2023,AL,Alabama,NUC,Nuclear,5452.7,megawatts
+2023,AL,Alabama,OBM,Other Biomass,6.4,megawatts
+2023,AL,Alabama,PET,Petroleum,42.6,megawatts
+2023,AL,Alabama,PETGT,Petroleum - GT,16.0,megawatts
+2023,AL,Alabama,PETIC,Petroleum - IC,26.6,megawatts
+2023,AL,Alabama,SOL,Solar,601.1,megawatts
+2023,AL,Alabama,SOLPV,Solar - PV,601.1,megawatts
+2023,AL,Alabama,WOO,Wood,610.3,megawatts
+2023,AR,Arkansas,ALL,All,13225.6,megawatts
+2023,AR,Arkansas,BAT,Battery,10.0,megawatts
+2023,AR,Arkansas,COL,Coal,4054.0,megawatts
+2023,AR,Arkansas,HYC,Hydroelectric,1251.8,megawatts
+2023,AR,Arkansas,NG,Natural Gas,5919.8,megawatts
+2023,AR,Arkansas,NGCC,Natural Gas - CC,4426.2,megawatts
+2023,AR,Arkansas,NGGT,Natural Gas - GT,697.6,megawatts
+2023,AR,Arkansas,NGIC,Natural Gas - IC,18.0,megawatts
+2023,AR,Arkansas,NGST,Natural Gas - ST,778.0,megawatts
+2023,AR,Arkansas,NUC,Nuclear,1825.0,megawatts
+2023,AR,Arkansas,PET,Petroleum,9.0,megawatts
+2023,AR,Arkansas,PETIC,Petroleum - IC,9.0,megawatts
+2023,AR,Arkansas,HPS,Pumped Storage,30.0,megawatts
+2023,AR,Arkansas,SOL,Solar,126.0,megawatts
+2023,AR,Arkansas,SOLPV,Solar - PV,126.0,megawatts
+2023,AR,Arkansas,ALL,All,1836.3,megawatts
+2023,AR,Arkansas,BAT,Battery,12.0,megawatts
+2023,AR,Arkansas,COL,Coal,680.0,megawatts
+2023,AR,Arkansas,HYC,Hydroelectric,13.4,megawatts
+2023,AR,Arkansas,NG,Natural Gas,212.2,megawatts
+2023,AR,Arkansas,NGCC,Natural Gas - CC,179.0,megawatts
+2023,AR,Arkansas,NGGT,Natural Gas - GT,5.2,megawatts
+2023,AR,Arkansas,NGST,Natural Gas - ST,28.0,megawatts
+2023,AR,Arkansas,OBM,Other Biomass,6.9,megawatts
+2023,AR,Arkansas,SOL,Solar,694.9,megawatts
+2023,AR,Arkansas,SOLPV,Solar - PV,694.9,megawatts
+2023,CA,California,PETIC,Petroleum - IC,188.9,megawatts
+2023,CA,California,SOL,Solar,19544.7,megawatts
+2023,CA,California,SOLPV,Solar - PV,18538.9,megawatts
+2023,CA,California,SOLTH,Solar - TH,1005.8,megawatts
+2023,CA,California,WND,Wind,5934.2,megawatts
+2023,KS,Kansas,WND,Wind,8170.2,megawatts
+2023,KS,Kansas,ALL,All,19197.4,megawatts
+2023,KS,Kansas,COL,Coal,4524.7,megawatts
+2023,KS,Kansas,HYC,Hydroelectric,7.0,megawatts
+2023,KS,Kansas,NG,Natural Gas,3851.7,megawatts
+2023,KS,Kansas,NGCC,Natural Gas - CC,247.0,megawatts
+2023,KS,Kansas,NGGT,Natural Gas - GT,2208.4,megawatts
+2023,KS,Kansas,NGIC,Natural Gas - IC,590.5,megawatts
+2023,KS,Kansas,NGST,Natural Gas - ST,805.8,megawatts
+2023,KS,Kansas,NUC,Nuclear,1176.7,megawatts
+2023,KS,Kansas,OT,Other,0.8,megawatts
+2023,KS,Kansas,OBM,Other Biomass,9.0,megawatts
+2023,KS,Kansas,PET,Petroleum,544.7,megawatts
+2023,KS,Kansas,PETGT,Petroleum - GT,223.5,megawatts
+2023,KS,Kansas,PETIC,Petroleum - IC,321.2,megawatts
+2023,KS,Kansas,SOL,Solar,40.1,megawatts
+2023,CA,California,WOO,Wood,642.8,megawatts
+2023,CA,California,ALL,All,90374.9,megawatts
+2023,CA,California,BAT,Battery,7984.6,megawatts
+2023,CA,California,COL,Coal,57.0,megawatts
+2023,CA,California,GEO,Geothermal,1885.0,megawatts
+2023,CA,California,HYC,Hydroelectric,10225.9,megawatts
+2023,CA,California,NG,Natural Gas,36169.8,megawatts
+2023,CA,California,NGCC,Natural Gas - CC,20391.1,megawatts
+2023,CA,California,NGGT,Natural Gas - GT,11469.4,megawatts
+2023,CA,California,NGIC,Natural Gas - IC,400.5,megawatts
+2023,CA,California,NGOTH,Natural Gas - OTH,154.8,megawatts
+2023,CA,California,NGST,Natural Gas - ST,3754.0,megawatts
+2023,CA,California,NUC,Nuclear,2240.0,megawatts
+2023,CA,California,OT,Other,94.4,megawatts
+2023,CA,California,OBM,Other Biomass,476.0,megawatts
+2023,CA,California,OOG,Other Gas,213.0,megawatts
+2023,CA,California,PET,Petroleum,415.2,megawatts
+2023,CA,California,PETGT,Petroleum - GT,186.9,megawatts
+2023,CA,California,PETIC,Petroleum - IC,228.3,megawatts
+2023,CA,California,HPS,Pumped Storage,3911.9,megawatts
+2023,CA,California,SOL,Solar,19775.1,megawatts
+2023,CA,California,SOLPV,Solar - PV,18769.3,megawatts
+2023,CA,California,SOLTH,Solar - TH,1005.8,megawatts
+2023,CA,California,WND,Wind,6284.2,megawatts
+2023,CA,California,WOO,Wood,642.8,megawatts
+2023,CO,Colorado,ALL,All,11207.8,megawatts
+2023,CO,Colorado,BAT,Battery,5.0,megawatts
+2023,CO,Colorado,COL,Coal,3804.0,megawatts
+2023,CO,Colorado,HYC,Hydroelectric,609.7,megawatts
+2023,CO,Colorado,NG,Natural Gas,4860.6,megawatts
+2023,CO,Colorado,NGCC,Natural Gas - CC,2585.0,megawatts
+2023,CO,Colorado,NGGT,Natural Gas - GT,1906.8,megawatts
+2023,CO,Colorado,NGIC,Natural Gas - IC,3.8,megawatts
+2023,CO,Colorado,NGST,Natural Gas - ST,365.0,megawatts
+2023,CO,Colorado,PET,Petroleum,175.1,megawatts
+2023,CO,Colorado,PETGT,Petroleum - GT,127.0,megawatts
+2023,CO,Colorado,PETIC,Petroleum - IC,48.1,megawatts
+2023,CO,Colorado,HPS,Pumped Storage,590.4,megawatts
+2023,CO,Colorado,SOL,Solar,6.8,megawatts
+2023,CO,Colorado,SOLPV,Solar - PV,6.8,megawatts
+2023,CO,Colorado,WND,Wind,1156.2,megawatts
+2023,CO,Colorado,ALL,All,8333.6,megawatts
+2023,CO,Colorado,BAT,Battery,236.0,megawatts
+2023,CO,Colorado,HYC,Hydroelectric,80.0,megawatts
+2023,CO,Colorado,NG,Natural Gas,1627.3,megawatts
+2023,CO,Colorado,NGCC,Natural Gas - CC,608.5,megawatts
+2023,CO,Colorado,NGGT,Natural Gas - GT,754.2,megawatts
+2023,CO,Colorado,NGIC,Natural Gas - IC,221.6,megawatts
+2023,CO,Colorado,NGST,Natural Gas - ST,43.0,megawatts
+2023,CO,Colorado,OT,Other,9.1,megawatts
+2023,CO,Colorado,OBM,Other Biomass,16.1,megawatts
+2023,CO,Colorado,OOG,Other Gas,3.0,megawatts
+2023,CO,Colorado,PET,Petroleum,2.4,megawatts
+2023,CO,Colorado,PETIC,Petroleum - IC,2.4,megawatts
+2023,CO,Colorado,SOL,Solar,2166.6,megawatts
+2023,CO,Colorado,SOLPV,Solar - PV,2166.6,megawatts
+2023,CO,Colorado,WND,Wind,4180.5,megawatts
+2023,CO,Colorado,WOO,Wood,12.6,megawatts
+2023,CO,Colorado,ALL,All,19541.4,megawatts
+2023,CO,Colorado,BAT,Battery,241.0,megawatts
+2023,CO,Colorado,COL,Coal,3804.0,megawatts
+2023,CO,Colorado,HYC,Hydroelectric,689.7,megawatts
+2023,CO,Colorado,NG,Natural Gas,6487.9,megawatts
+2023,CO,Colorado,NGCC,Natural Gas - CC,3193.5,megawatts
+2023,CO,Colorado,NGGT,Natural Gas - GT,2661.0,megawatts
+2023,CO,Colorado,NGIC,Natural Gas - IC,225.4,megawatts
+2023,FL,Florida,WOO,Wood,267.7,megawatts
+2023,FL,Florida,ALL,All,68722.9,megawatts
+2023,FL,Florida,BAT,Battery,560.7,megawatts
+2023,FL,Florida,COL,Coal,3989.7,megawatts
+2023,FL,Florida,HYC,Hydroelectric,43.5,megawatts
+2023,FL,Florida,NG,Natural Gas,49735.3,megawatts
+2023,FL,Florida,NGCC,Natural Gas - CC,35743.0,megawatts
+2023,FL,Florida,NGGT,Natural Gas - GT,8791.0,megawatts
+2023,FL,Florida,NGIC,Natural Gas - IC,175.4,megawatts
+2023,FL,Florida,NGST,Natural Gas - ST,5025.9,megawatts
+2023,FL,Florida,NUC,Nuclear,3666.0,megawatts
+2023,FL,Florida,OT,Other,312.9,megawatts
+2023,FL,Florida,OBM,Other Biomass,631.4,megawatts
+2023,FL,Florida,PET,Petroleum,1610.9,megawatts
+2023,FL,Florida,PETGT,Petroleum - GT,1513.5,megawatts
+2023,FL,Florida,PETIC,Petroleum - IC,97.4,megawatts
+2023,FL,Florida,SOL,Solar,7802.3,megawatts
+2023,FL,Florida,SOLPV,Solar - PV,7802.3,megawatts
+2023,FL,Florida,WOO,Wood,370.2,megawatts
+2023,GA,Georgia,ALL,All,26480.8,megawatts
+2023,GA,Georgia,BAT,Battery,0.2,megawatts
+2023,GA,Georgia,COL,Coal,5780.0,megawatts
+2023,GA,Georgia,HYC,Hydroelectric,1976.4,megawatts
+2023,GA,Georgia,NG,Natural Gas,10353.8,megawatts
+2023,GA,Georgia,NGCC,Natural Gas - CC,6579.2,megawatts
+2023,GA,Georgia,NGGT,Natural Gas - GT,3050.0,megawatts
+2023,GA,Georgia,NGIC,Natural Gas - IC,0.4,megawatts
+2023,GA,Georgia,NGOTH,Natural Gas - OTH,0.2,megawatts
+2023,GA,Georgia,NGST,Natural Gas - ST,724.0,megawatts
+2023,GA,Georgia,NUC,Nuclear,5175.0,megawatts
+2023,GA,Georgia,PET,Petroleum,938.1,megawatts
+2023,GA,Georgia,PETGT,Petroleum - GT,933.0,megawatts
+2023,GA,Georgia,PETIC,Petroleum - IC,5.1,megawatts
+2023,GA,Georgia,HPS,Pumped Storage,1897.4,megawatts
+2023,GA,Georgia,SOL,Solar,359.9,megawatts
+2023,GA,Georgia,SOLPV,Solar - PV,359.9,megawatts
+2023,GA,Georgia,ALL,All,11304.9,megawatts
+2023,GA,Georgia,BAT,Battery,81.0,megawatts
+2023,GA,Georgia,HYC,Hydroelectric,8.6,megawatts
+2023,GA,Georgia,NG,Natural Gas,6132.4,megawatts
+2023,GA,Georgia,NGCC,Natural Gas - CC,1487.8,megawatts
+2023,GA,Georgia,NGGT,Natural Gas - GT,4519.1,megawatts
+2023,GA,Georgia,NGIC,Natural Gas - IC,6.6,megawatts
+2023,GA,Georgia,NGST,Natural Gas - ST,118.9,megawatts
+2023,GA,Georgia,OBM,Other Biomass,55.8,megawatts
+2023,GA,Georgia,PET,Petroleum,252.7,megawatts
+2023,GA,Georgia,PETGT,Petroleum - GT,74.0,megawatts
+2023,GA,Georgia,PETIC,Petroleum - IC,94.9,megawatts
+2023,GA,Georgia,PETST,Petroleum - ST,83.8,megawatts
+2023,GA,Georgia,SOL,Solar,3763.1,megawatts
+2023,GA,Georgia,SOLPV,Solar - PV,3763.1,megawatts
+2023,GA,Georgia,WOO,Wood,1011.3,megawatts
+2023,GA,Georgia,ALL,All,37785.7,megawatts
+2023,GA,Georgia,BAT,Battery,81.2,megawatts
+2023,GA,Georgia,COL,Coal,5780.0,megawatts
+2023,GA,Georgia,HYC,Hydroelectric,1985.0,megawatts
+2023,GA,Georgia,NG,Natural Gas,16486.2,megawatts
+2023,GA,Georgia,NGCC,Natural Gas - CC,8067.0,megawatts
+2023,GA,Georgia,NGGT,Natural Gas - GT,7569.1,megawatts
+2023,GA,Georgia,NGIC,Natural Gas - IC,7.0,megawatts
+2023,GA,Georgia,NGOTH,Natural Gas - OTH,0.2,megawatts
+2023,GA,Georgia,NGST,Natural Gas - ST,842.9,megawatts
+2023,GA,Georgia,NUC,Nuclear,5175.0,megawatts
+2023,GA,Georgia,OBM,Other Biomass,55.8,megawatts
+2023,GA,Georgia,PET,Petroleum,1190.8,megawatts
+2023,GA,Georgia,PETGT,Petroleum - GT,1007.0,megawatts
+2023,GA,Georgia,PETIC,Petroleum - IC,100.0,megawatts
+2023,GA,Georgia,PETST,Petroleum - ST,83.8,megawatts
+2023,GA,Georgia,HPS,Pumped Storage,1897.4,megawatts
+2023,GA,Georgia,SOL,Solar,4123.0,megawatts
+2023,GA,Georgia,SOLPV,Solar - PV,4123.0,megawatts
+2023,GA,Georgia,WOO,Wood,1011.3,megawatts
+2023,HI,Hawaii,ALL,All,1802.3,megawatts
+2023,HI,Hawaii,BAT,Battery,2.0,megawatts
+2023,HI,Hawaii,HYC,Hydroelectric,4.1,megawatts
+2023,HI,Hawaii,OT,Other,27.5,megawatts
+2023,HI,Hawaii,OBM,Other Biomass,60.4,megawatts
+2023,HI,Hawaii,PET,Petroleum,1664.3,megawatts
+2023,HI,Hawaii,PETGT,Petroleum - GT,304.3,megawatts
+2023,HI,Hawaii,PETIC,Petroleum - IC,183.0,megawatts
+2023,HI,Hawaii,PETOTH,Petroleum - OTH,158.8,megawatts
+2023,HI,Hawaii,PETST,Petroleum - ST,1018.2,megawatts
+2023,HI,Hawaii,SOL,Solar,44.0,megawatts
+2023,HI,Hawaii,SOLPV,Solar - PV,44.0,megawatts
+2023,HI,Hawaii,ALL,All,1419.7,megawatts
+2023,HI,Hawaii,BAT,Battery,357.9,megawatts
+2023,HI,Hawaii,GEO,Geothermal,43.0,megawatts
+2023,HI,Hawaii,HYC,Hydroelectric,28.3,megawatts
+2023,HI,Hawaii,OBM,Other Biomass,86.0,megawatts
+2023,HI,Hawaii,PET,Petroleum,315.6,megawatts
+2023,HI,Hawaii,PETGT,Petroleum - GT,32.8,megawatts
+2023,HI,Hawaii,PETIC,Petroleum - IC,2.0,megawatts
+2023,HI,Hawaii,PETOTH,Petroleum - OTH,280.8,megawatts
+2023,HI,Hawaii,SOL,Solar,348.2,megawatts
+2023,HI,Hawaii,SOLPV,Solar - PV,348.2,megawatts
+2023,HI,Hawaii,WND,Wind,233.2,megawatts
+2023,HI,Hawaii,WOO,Wood,7.5,megawatts
+2023,HI,Hawaii,ALL,All,3222.0,megawatts
+2023,HI,Hawaii,BAT,Battery,359.9,megawatts
+2023,HI,Hawaii,GEO,Geothermal,43.0,megawatts
+2023,HI,Hawaii,HYC,Hydroelectric,32.4,megawatts
+2023,HI,Hawaii,OT,Other,27.5,megawatts
+2023,HI,Hawaii,OBM,Other Biomass,146.4,megawatts
+2023,HI,Hawaii,PET,Petroleum,1979.9,megawatts
+2023,HI,Hawaii,PETGT,Petroleum - GT,337.1,megawatts
+2023,HI,Hawaii,PETIC,Petroleum - IC,185.0,megawatts
+2023,HI,Hawaii,PETOTH,Petroleum - OTH,439.6,megawatts
+2023,HI,Hawaii,PETST,Petroleum - ST,1018.2,megawatts
+2023,HI,Hawaii,SOL,Solar,392.2,megawatts
+2023,HI,Hawaii,SOLPV,Solar - PV,392.2,megawatts
+2023,HI,Hawaii,WND,Wind,233.2,megawatts
+2023,HI,Hawaii,WOO,Wood,7.5,megawatts
+2023,IA,Iowa,ALL,All,18017.6,megawatts
+2023,IA,Iowa,BAT,Battery,8.9,megawatts
+2023,IA,Iowa,COL,Coal,4412.9,megawatts
+2023,IA,Iowa,HYC,Hydroelectric,208.2,megawatts
+2023,IA,Iowa,NG,Natural Gas,3470.6,megawatts
+2023,IA,Iowa,NGCC,Natural Gas - CC,1693.9,megawatts
+2023,IA,Iowa,NGGT,Natural Gas - GT,1167.1,megawatts
+2023,IA,Iowa,NGIC,Natural Gas - IC,154.3,megawatts
+2023,IA,Iowa,NGST,Natural Gas - ST,455.3,megawatts
+2023,IA,Iowa,PET,Petroleum,690.7,megawatts
+2023,IA,Iowa,PETGT,Petroleum - GT,201.9,megawatts
+2023,IA,Iowa,PETIC,Petroleum - IC,488.8,megawatts
+2023,IA,Iowa,SOL,Solar,149.6,megawatts
+2023,IA,Iowa,SOLPV,Solar - PV,149.6,megawatts
+2023,IA,Iowa,WND,Wind,9076.7,megawatts
+2023,IA,Iowa,ALL,All,4688.8,megawatts
+2023,IA,Iowa,COL,Coal,447.9,megawatts
+2023,IA,Iowa,HYC,Hydroelectric,1.2,megawatts
+2023,IA,Iowa,NG,Natural Gas,233.1,megawatts
+2023,IA,Iowa,NGCC,Natural Gas - CC,48.0,megawatts
+2023,IA,Iowa,NGGT,Natural Gas - GT,43.5,megawatts
+2023,IA,Iowa,NGIC,Natural Gas - IC,11.8,megawatts
+2023,IA,Iowa,NGST,Natural Gas - ST,129.8,megawatts
+2023,IA,Iowa,OBM,Other Biomass,20.6,megawatts
+2023,IA,Iowa,PET,Petroleum,146.5,megawatts
+2023,IA,Iowa,PETIC,Petroleum - IC,114.5,megawatts
+2023,IA,Iowa,PETST,Petroleum - ST,32.0,megawatts
+2023,IA,Iowa,SOL,Solar,112.4,megawatts
+2023,IA,Iowa,SOLPV,Solar - PV,112.4,megawatts
+2023,IA,Iowa,WND,Wind,3727.1,megawatts
+2023,IA,Iowa,ALL,All,22706.4,megawatts
+2023,IA,Iowa,BAT,Battery,8.9,megawatts
+2023,IA,Iowa,COL,Coal,4860.8,megawatts
+2023,IA,Iowa,HYC,Hydroelectric,209.4,megawatts
+2023,IA,Iowa,NG,Natural Gas,3703.7,megawatts
+2023,IA,Iowa,NGCC,Natural Gas - CC,1741.9,megawatts
+2023,IA,Iowa,NGGT,Natural Gas - GT,1210.6,megawatts
+2023,IA,Iowa,NGIC,Natural Gas - IC,166.1,megawatts
+2023,IA,Iowa,NGST,Natural Gas - ST,585.1,megawatts
+2023,IA,Iowa,OBM,Other Biomass,20.6,megawatts
+2023,IA,Iowa,PET,Petroleum,837.2,megawatts
+2023,IA,Iowa,PETGT,Petroleum - GT,201.9,megawatts
+2023,IA,Iowa,PETIC,Petroleum - IC,603.3,megawatts
+2023,IA,Iowa,PETST,Petroleum - ST,32.0,megawatts
+2023,IA,Iowa,SOL,Solar,262.0,megawatts
+2023,IA,Iowa,SOLPV,Solar - PV,262.0,megawatts
+2023,IA,Iowa,WND,Wind,12803.8,megawatts
+2023,ID,Idaho,ALL,All,3547.0,megawatts
+2023,ID,Idaho,HYC,Hydroelectric,2393.2,megawatts
+2023,ID,Idaho,NG,Natural Gas,967.6,megawatts
+2023,ID,Idaho,NGCC,Natural Gas - CC,353.0,megawatts
+2023,ID,Idaho,NGGT,Natural Gas - GT,614.6,megawatts
+2023,AR,Arkansas,WOO,Wood,216.9,megawatts
+2023,AR,Arkansas,ALL,All,15061.9,megawatts
+2023,AR,Arkansas,BAT,Battery,22.0,megawatts
+2023,AR,Arkansas,COL,Coal,4734.0,megawatts
+2023,AR,Arkansas,HYC,Hydroelectric,1265.2,megawatts
+2023,AR,Arkansas,NG,Natural Gas,6132.0,megawatts
+2023,AR,Arkansas,NGCC,Natural Gas - CC,4605.2,megawatts
+2023,AR,Arkansas,NGGT,Natural Gas - GT,702.8,megawatts
+2023,AR,Arkansas,NGIC,Natural Gas - IC,18.0,megawatts
+2023,AR,Arkansas,NGST,Natural Gas - ST,806.0,megawatts
+2023,AR,Arkansas,NUC,Nuclear,1825.0,megawatts
+2023,AR,Arkansas,OBM,Other Biomass,6.9,megawatts
+2023,AR,Arkansas,PET,Petroleum,9.0,megawatts
+2023,AR,Arkansas,PETIC,Petroleum - IC,9.0,megawatts
+2023,AR,Arkansas,HPS,Pumped Storage,30.0,megawatts
+2023,AR,Arkansas,SOL,Solar,820.9,megawatts
+2023,AR,Arkansas,SOLPV,Solar - PV,820.9,megawatts
+2023,AR,Arkansas,WOO,Wood,216.9,megawatts
+2023,AZ,Arizona,ALL,All,21598.3,megawatts
+2023,AZ,Arizona,BAT,Battery,233.0,megawatts
+2023,AZ,Arizona,COL,Coal,2939.0,megawatts
+2023,AZ,Arizona,HYC,Hydroelectric,2721.9,megawatts
+2023,AZ,Arizona,NG,Natural Gas,10963.9,megawatts
+2023,AZ,Arizona,NGCC,Natural Gas - CC,6814.0,megawatts
+2023,AZ,Arizona,NGGT,Natural Gas - GT,3053.9,megawatts
+2023,AZ,Arizona,NGIC,Natural Gas - IC,182.0,megawatts
+2023,AZ,Arizona,NGST,Natural Gas - ST,914.0,megawatts
+2023,AZ,Arizona,NUC,Nuclear,3937.0,megawatts
+2023,AZ,Arizona,PET,Petroleum,267.0,megawatts
+2023,AZ,Arizona,PETGT,Petroleum - GT,86.0,megawatts
+2023,AZ,Arizona,PETST,Petroleum - ST,181.0,megawatts
+2023,AZ,Arizona,HPS,Pumped Storage,216.3,megawatts
+2023,AZ,Arizona,SOL,Solar,320.2,megawatts
+2023,WI,Wisconsin,OBM,Other Biomass,79.2,megawatts
+2023,WI,Wisconsin,PET,Petroleum,64.3,megawatts
+2023,WI,Wisconsin,PETGT,Petroleum - GT,15.0,megawatts
+2023,WI,Wisconsin,PETIC,Petroleum - IC,49.3,megawatts
+2023,WI,Wisconsin,SOL,Solar,205.6,megawatts
+2023,WI,Wisconsin,SOLPV,Solar - PV,205.6,megawatts
+2023,WI,Wisconsin,WND,Wind,189.7,megawatts
+2023,WI,Wisconsin,WOO,Wood,127.8,megawatts
+2023,WI,Wisconsin,ALL,All,17579.9,megawatts
+2023,WI,Wisconsin,BAT,Battery,5.7,megawatts
+2023,WI,Wisconsin,COL,Coal,5226.2,megawatts
+2023,WI,Wisconsin,HYC,Hydroelectric,410.0,megawatts
+2023,WI,Wisconsin,NG,Natural Gas,7309.1,megawatts
+2023,WI,Wisconsin,NGCC,Natural Gas - CC,3474.0,megawatts
+2023,WI,Wisconsin,NGGT,Natural Gas - GT,3172.2,megawatts
+2023,WI,Wisconsin,NGIC,Natural Gas - IC,153.5,megawatts
+2023,WI,Wisconsin,NGST,Natural Gas - ST,509.4,megawatts
+2023,WI,Wisconsin,NUC,Nuclear,1186.6,megawatts
+2023,WI,Wisconsin,OBM,Other Biomass,79.2,megawatts
+2023,WI,Wisconsin,PET,Petroleum,636.3,megawatts
+2023,WI,Wisconsin,PETGT,Petroleum - GT,374.5,megawatts
+2023,WI,Wisconsin,PETIC,Petroleum - IC,203.4,megawatts
+2023,WI,Wisconsin,PETST,Petroleum - ST,58.4,megawatts
+2023,WI,Wisconsin,SOL,Solar,1648.2,megawatts
+2023,WI,Wisconsin,SOLPV,Solar - PV,1648.2,megawatts
+2023,WI,Wisconsin,WND,Wind,826.2,megawatts
+2023,WI,Wisconsin,WOO,Wood,252.4,megawatts
+2023,WV,West Virginia,ALL,All,11018.9,megawatts
+2023,WV,West Virginia,COL,Coal,10424.4,megawatts
+2023,WV,West Virginia,HYC,Hydroelectric,133.5,megawatts
+2023,WV,West Virginia,NG,Natural Gas,450.0,megawatts
+2023,WV,West Virginia,NGGT,Natural Gas - GT,450.0,megawatts
+2023,WV,West Virginia,PET,Petroleum,11.0,megawatts
+2023,WV,West Virginia,PETGT,Petroleum - GT,11.0,megawatts
+2023,WV,West Virginia,ALL,All,3986.2,megawatts
+2023,WV,West Virginia,BAT,Battery,47.5,megawatts
+2023,WV,West Virginia,COL,Coal,2118.0,megawatts
+2023,WV,West Virginia,HYC,Hydroelectric,207.3,megawatts
+2023,WV,West Virginia,NG,Natural Gas,755.0,megawatts
+2023,WV,West Virginia,NGGT,Natural Gas - GT,639.5,megawatts
+2023,WV,West Virginia,NGST,Natural Gas - ST,115.5,megawatts
+2023,WV,West Virginia,OBM,Other Biomass,3.2,megawatts
+2023,WV,West Virginia,WND,Wind,855.2,megawatts
+2023,WV,West Virginia,ALL,All,15005.1,megawatts
+2023,WV,West Virginia,BAT,Battery,47.5,megawatts
+2023,WV,West Virginia,COL,Coal,12542.4,megawatts
+2023,WV,West Virginia,HYC,Hydroelectric,340.8,megawatts
+2023,WV,West Virginia,NG,Natural Gas,1205.0,megawatts
+2023,WV,West Virginia,NGGT,Natural Gas - GT,1089.5,megawatts
+2023,WV,West Virginia,NGST,Natural Gas - ST,115.5,megawatts
+2023,WV,West Virginia,OBM,Other Biomass,3.2,megawatts
+2023,WV,West Virginia,PET,Petroleum,11.0,megawatts
+2023,WV,West Virginia,PETGT,Petroleum - GT,11.0,megawatts
+2023,WV,West Virginia,WND,Wind,855.2,megawatts
+2023,WY,Wyoming,ALL,All,8392.7,megawatts
+2023,WY,Wyoming,COL,Coal,5913.0,megawatts
+2023,WY,Wyoming,HYC,Hydroelectric,304.5,megawatts
+2023,WY,Wyoming,NG,Natural Gas,486.0,megawatts
+2023,WY,Wyoming,NGCC,Natural Gas - CC,94.0,megawatts
+2023,WY,Wyoming,NGGT,Natural Gas - GT,145.0,megawatts
+2023,WY,Wyoming,NGST,Natural Gas - ST,247.0,megawatts
+2023,WY,Wyoming,PET,Petroleum,4.7,megawatts
+2023,WY,Wyoming,PETIC,Petroleum - IC,4.7,megawatts
+2023,WY,Wyoming,WND,Wind,1684.5,megawatts
+2023,WY,Wyoming,ALL,All,1799.1,megawatts
+2023,WY,Wyoming,COL,Coal,156.0,megawatts
+2023,WY,Wyoming,HYC,Hydroelectric,2.6,megawatts
+2023,WY,Wyoming,NG,Natural Gas,109.3,megawatts
+2023,WY,Wyoming,NGGT,Natural Gas - GT,102.3,megawatts
+2023,WY,Wyoming,NGIC,Natural Gas - IC,7.0,megawatts
+2023,WY,Wyoming,OT,Other,13.3,megawatts
+2023,WY,Wyoming,OOG,Other Gas,3.3,megawatts
+2023,WY,Wyoming,PET,Petroleum,1.1,megawatts
+2023,WY,Wyoming,PETIC,Petroleum - IC,1.1,megawatts
+2023,WY,Wyoming,SOL,Solar,92.0,megawatts
+2023,WY,Wyoming,SOLPV,Solar - PV,92.0,megawatts
+2023,WY,Wyoming,WND,Wind,1421.5,megawatts
+2023,WY,Wyoming,ALL,All,10191.8,megawatts
+2023,WY,Wyoming,COL,Coal,6069.0,megawatts
+2023,WY,Wyoming,HYC,Hydroelectric,307.1,megawatts
+2023,WY,Wyoming,NG,Natural Gas,595.3,megawatts
+2023,WY,Wyoming,NGCC,Natural Gas - CC,94.0,megawatts
+2023,WY,Wyoming,NGGT,Natural Gas - GT,247.3,megawatts
+2023,WY,Wyoming,NGIC,Natural Gas - IC,7.0,megawatts
+2023,WY,Wyoming,NGST,Natural Gas - ST,247.0,megawatts
+2023,WY,Wyoming,OT,Other,13.3,megawatts
+2023,WY,Wyoming,OOG,Other Gas,3.3,megawatts
+2023,WY,Wyoming,PET,Petroleum,5.8,megawatts
+2023,WY,Wyoming,PETIC,Petroleum - IC,5.8,megawatts
+2023,WY,Wyoming,SOL,Solar,92.0,megawatts
+2023,WY,Wyoming,SOLPV,Solar - PV,92.0,megawatts
+2023,WY,Wyoming,WND,Wind,3106.0,megawatts
+2023,AZ,Arizona,SOLPV,Solar - PV,320.2,megawatts
+2023,AZ,Arizona,ALL,All,8286.3,megawatts
+2023,AZ,Arizona,BAT,Battery,698.0,megawatts
+2023,AZ,Arizona,NG,Natural Gas,3377.1,megawatts
+2023,AZ,Arizona,NGCC,Natural Gas - CC,3367.6,megawatts
+2023,AZ,Arizona,NGGT,Natural Gas - GT,7.9,megawatts
+2023,AZ,Arizona,NGIC,Natural Gas - IC,1.6,megawatts
+2023,AZ,Arizona,OBM,Other Biomass,3.2,megawatts
+2023,AZ,Arizona,PET,Petroleum,1.5,megawatts
+2023,AZ,Arizona,PETIC,Petroleum - IC,1.5,megawatts
+2023,AZ,Arizona,SOL,Solar,3326.3,megawatts
+2023,AZ,Arizona,SOLPV,Solar - PV,3030.7,megawatts
+2023,AZ,Arizona,SOLTH,Solar - TH,295.6,megawatts
+2023,AZ,Arizona,WND,Wind,855.5,megawatts
+2023,AZ,Arizona,WOO,Wood,24.7,megawatts
+2023,AZ,Arizona,ALL,All,29884.6,megawatts
+2023,AZ,Arizona,BAT,Battery,931.0,megawatts
+2023,AZ,Arizona,COL,Coal,2939.0,megawatts
+2023,AZ,Arizona,HYC,Hydroelectric,2721.9,megawatts
+2023,AZ,Arizona,NG,Natural Gas,14341.0,megawatts
+2023,AZ,Arizona,NGCC,Natural Gas - CC,10181.6,megawatts
+2023,AZ,Arizona,NGGT,Natural Gas - GT,3061.8,megawatts
+2023,AZ,Arizona,NGIC,Natural Gas - IC,183.6,megawatts
+2023,AZ,Arizona,NGST,Natural Gas - ST,914.0,megawatts
+2023,AZ,Arizona,NUC,Nuclear,3937.0,megawatts
+2023,AZ,Arizona,OBM,Other Biomass,3.2,megawatts
+2023,AZ,Arizona,PET,Petroleum,268.5,megawatts
+2023,AZ,Arizona,PETGT,Petroleum - GT,86.0,megawatts
+2023,AZ,Arizona,PETIC,Petroleum - IC,1.5,megawatts
+2023,AZ,Arizona,PETST,Petroleum - ST,181.0,megawatts
+2023,AZ,Arizona,HPS,Pumped Storage,216.3,megawatts
+2023,AZ,Arizona,SOL,Solar,3646.5,megawatts
+2023,AZ,Arizona,SOLPV,Solar - PV,3350.9,megawatts
+2023,AZ,Arizona,SOLTH,Solar - TH,295.6,megawatts
+2023,AZ,Arizona,WND,Wind,855.5,megawatts
+2023,AZ,Arizona,WOO,Wood,24.7,megawatts
+2023,CA,California,ALL,All,28570.6,megawatts
+2023,CA,California,BAT,Battery,420.5,megawatts
+2023,CA,California,GEO,Geothermal,125.0,megawatts
+2023,CA,California,HYC,Hydroelectric,9660.4,megawatts
+2023,CA,California,NG,Natural Gas,11516.1,megawatts
+2023,CA,California,NGCC,Natural Gas - CC,7114.7,megawatts
+2023,CA,California,NGGT,Natural Gas - GT,3296.9,megawatts
+2023,CA,California,NGIC,Natural Gas - IC,232.6,megawatts
+2023,CA,California,NGST,Natural Gas - ST,871.9,megawatts
+2023,CA,California,NUC,Nuclear,2240.0,megawatts
+2023,CA,California,PET,Petroleum,116.3,megawatts
+2023,CA,California,PETGT,Petroleum - GT,76.9,megawatts
+2023,CA,California,PETIC,Petroleum - IC,39.4,megawatts
+2023,CA,California,HPS,Pumped Storage,3911.9,megawatts
+2023,CA,California,SOL,Solar,230.4,megawatts
+2023,CA,California,SOLPV,Solar - PV,230.4,megawatts
+2023,CA,California,WND,Wind,350.0,megawatts
+2023,CA,California,ALL,All,61804.3,megawatts
+2023,CA,California,BAT,Battery,7564.1,megawatts
+2023,CA,California,COL,Coal,57.0,megawatts
+2023,CA,California,GEO,Geothermal,1760.0,megawatts
+2023,CA,California,HYC,Hydroelectric,565.5,megawatts
+2023,CA,California,NG,Natural Gas,24653.7,megawatts
+2023,CA,California,NGCC,Natural Gas - CC,13276.4,megawatts
+2023,CA,California,NGGT,Natural Gas - GT,8172.5,megawatts
+2023,CA,California,NGIC,Natural Gas - IC,167.9,megawatts
+2023,CA,California,NGOTH,Natural Gas - OTH,154.8,megawatts
+2023,CA,California,NGST,Natural Gas - ST,2882.1,megawatts
+2023,CA,California,OT,Other,94.4,megawatts
+2023,CA,California,OBM,Other Biomass,476.0,megawatts
+2023,CA,California,OOG,Other Gas,213.0,megawatts
+2023,CA,California,PET,Petroleum,298.9,megawatts
+2023,CA,California,PETGT,Petroleum - GT,110.0,megawatts
+2023,MA,Massachusetts,SOL,Solar,1339.1,megawatts
+2023,MA,Massachusetts,SOLPV,Solar - PV,1339.1,megawatts
+2023,MA,Massachusetts,WND,Wind,101.8,megawatts
+2023,MA,Massachusetts,WOO,Wood,14.9,megawatts
+2023,MD,Maryland,ALL,All,1072.7,megawatts
+2023,MD,Maryland,NG,Natural Gas,993.3,megawatts
+2023,MD,Maryland,NGCC,Natural Gas - CC,991.3,megawatts
+2023,MD,Maryland,NGIC,Natural Gas - IC,2.0,megawatts
+2023,MD,Maryland,PET,Petroleum,73.9,megawatts
+2023,MD,Maryland,PETGT,Petroleum - GT,9.0,megawatts
+2023,MD,Maryland,PETIC,Petroleum - IC,64.9,megawatts
+2023,MD,Maryland,SOL,Solar,5.5,megawatts
+2023,MD,Maryland,SOLPV,Solar - PV,5.5,megawatts
+2023,MD,Maryland,ALL,All,10851.4,megawatts
+2023,MD,Maryland,BAT,Battery,7.7,megawatts
+2023,MD,Maryland,COL,Coal,1453.0,megawatts
+2023,MD,Maryland,HYC,Hydroelectric,514.9,megawatts
+2023,MD,Maryland,NG,Natural Gas,4639.4,megawatts
+2023,MD,Maryland,NGCC,Natural Gas - CC,1754.5,megawatts
+2023,MD,Maryland,NGGT,Natural Gas - GT,1675.6,megawatts
+2023,MD,Maryland,NGIC,Natural Gas - IC,9.5,megawatts
+2023,MD,Maryland,NGST,Natural Gas - ST,1199.8,megawatts
+2023,MD,Maryland,NUC,Nuclear,1745.2,megawatts
+2023,MD,Maryland,OBM,Other Biomass,137.3,megawatts
+2023,MD,Maryland,PET,Petroleum,1582.4,megawatts
+2023,MD,Maryland,PETGT,Petroleum - GT,582.1,megawatts
+2023,MD,Maryland,PETIC,Petroleum - IC,19.3,megawatts
+2023,MD,Maryland,PETST,Petroleum - ST,981.0,megawatts
+2023,MD,Maryland,SOL,Solar,578.9,megawatts
+2023,MD,Maryland,SOLPV,Solar - PV,578.9,megawatts
+2023,KS,Kansas,SOLPV,Solar - PV,40.1,megawatts
+2023,KS,Kansas,WND,Wind,9042.7,megawatts
+2023,KY,Kentucky,ALL,All,17372.6,megawatts
+2023,KY,Kentucky,COL,Coal,9162.0,megawatts
+2023,KY,Kentucky,HYC,Hydroelectric,1132.6,megawatts
+2023,KY,Kentucky,NG,Natural Gas,7023.6,megawatts
+2023,KY,Kentucky,NGCC,Natural Gas - CC,1789.0,megawatts
+2023,KY,Kentucky,NGGT,Natural Gas - GT,4751.6,megawatts
+2023,KY,Kentucky,NGST,Natural Gas - ST,483.0,megawatts
+2023,KY,Kentucky,OBM,Other Biomass,13.6,megawatts
+2023,KY,Kentucky,PET,Petroleum,11.9,megawatts
+2023,KY,Kentucky,PETIC,Petroleum - IC,11.9,megawatts
+2023,KY,Kentucky,SOL,Solar,28.9,megawatts
+2023,KY,Kentucky,SOLPV,Solar - PV,28.9,megawatts
+2023,KY,Kentucky,ALL,All,963.1,megawatts
+2023,KY,Kentucky,HYC,Hydroelectric,4.8,megawatts
+2023,KY,Kentucky,NG,Natural Gas,848.0,megawatts
+2023,KY,Kentucky,NGGT,Natural Gas - GT,848.0,megawatts
+2023,KY,Kentucky,OBM,Other Biomass,4.6,megawatts
+2023,KY,Kentucky,SOL,Solar,53.4,megawatts
+2023,KY,Kentucky,SOLPV,Solar - PV,53.4,megawatts
+2023,KY,Kentucky,WOO,Wood,52.3,megawatts
+2023,KY,Kentucky,ALL,All,18335.7,megawatts
+2023,KY,Kentucky,COL,Coal,9162.0,megawatts
+2023,KY,Kentucky,HYC,Hydroelectric,1137.4,megawatts
+2023,KY,Kentucky,NG,Natural Gas,7871.6,megawatts
+2023,KY,Kentucky,NGCC,Natural Gas - CC,1789.0,megawatts
+2023,KY,Kentucky,NGGT,Natural Gas - GT,5599.6,megawatts
+2023,KY,Kentucky,NGST,Natural Gas - ST,483.0,megawatts
+2023,KY,Kentucky,OBM,Other Biomass,18.2,megawatts
+2023,KY,Kentucky,PET,Petroleum,11.9,megawatts
+2023,KY,Kentucky,PETIC,Petroleum - IC,11.9,megawatts
+2023,ID,Idaho,OBM,Other Biomass,3.2,megawatts
+2023,ID,Idaho,PET,Petroleum,5.4,megawatts
+2023,ID,Idaho,PETIC,Petroleum - IC,5.4,megawatts
+2023,ID,Idaho,SOL,Solar,120.0,megawatts
+2023,ID,Idaho,SOLPV,Solar - PV,120.0,megawatts
+2023,ID,Idaho,WND,Wind,57.6,megawatts
+2023,ID,Idaho,ALL,All,1805.6,megawatts
+2023,ID,Idaho,GEO,Geothermal,10.0,megawatts
+2023,ID,Idaho,HYC,Hydroelectric,237.6,megawatts
+2023,ID,Idaho,NG,Natural Gas,269.3,megawatts
+2023,ID,Idaho,NGCC,Natural Gas - CC,248.0,megawatts
+2023,ID,Idaho,NGGT,Natural Gas - GT,4.6,megawatts
+2023,ID,Idaho,NGST,Natural Gas - ST,16.7,megawatts
+2023,ID,Idaho,OT,Other,14.8,megawatts
+2023,ID,Idaho,OBM,Other Biomass,15.1,megawatts
+2023,ID,Idaho,SOL,Solar,282.0,megawatts
+2023,ID,Idaho,SOLPV,Solar - PV,282.0,megawatts
+2023,ID,Idaho,WND,Wind,910.7,megawatts
+2023,ID,Idaho,WOO,Wood,66.1,megawatts
+2023,ID,Idaho,ALL,All,5352.6,megawatts
+2023,ID,Idaho,GEO,Geothermal,10.0,megawatts
+2023,ID,Idaho,HYC,Hydroelectric,2630.8,megawatts
+2023,ID,Idaho,NG,Natural Gas,1236.9,megawatts
+2023,ID,Idaho,NGCC,Natural Gas - CC,601.0,megawatts
+2023,ID,Idaho,NGGT,Natural Gas - GT,619.2,megawatts
+2023,ID,Idaho,NGST,Natural Gas - ST,16.7,megawatts
+2023,ID,Idaho,OT,Other,14.8,megawatts
+2023,ID,Idaho,OBM,Other Biomass,18.3,megawatts
+2023,ID,Idaho,PET,Petroleum,5.4,megawatts
+2023,ID,Idaho,PETIC,Petroleum - IC,5.4,megawatts
+2023,ID,Idaho,SOL,Solar,402.0,megawatts
+2023,ID,Idaho,SOLPV,Solar - PV,402.0,megawatts
+2023,ID,Idaho,WND,Wind,968.3,megawatts
+2023,ID,Idaho,WOO,Wood,66.1,megawatts
+2023,IL,Illinois,ALL,All,3864.2,megawatts
+2023,IL,Illinois,BAT,Battery,0.3,megawatts
+2023,IL,Illinois,COL,Coal,483.7,megawatts
+2023,IL,Illinois,HYC,Hydroelectric,12.0,megawatts
+2023,IL,Illinois,NG,Natural Gas,3012.3,megawatts
+2023,IL,Illinois,NGCC,Natural Gas - CC,589.9,megawatts
+2023,IL,Illinois,NGGT,Natural Gas - GT,2288.8,megawatts
+2023,IL,Illinois,NGIC,Natural Gas - IC,105.4,megawatts
+2023,IL,Illinois,NGST,Natural Gas - ST,28.2,megawatts
+2023,IL,Illinois,OBM,Other Biomass,13.4,megawatts
+2023,IL,Illinois,PET,Petroleum,334.9,megawatts
+2023,IL,Illinois,PETGT,Petroleum - GT,57.6,megawatts
+2023,IL,Illinois,PETIC,Petroleum - IC,277.3,megawatts
+2023,IL,Illinois,SOL,Solar,1.3,megawatts
+2023,IL,Illinois,SOLPV,Solar - PV,1.3,megawatts
+2023,IL,Illinois,WND,Wind,6.3,megawatts
+2023,IL,Illinois,ALL,All,41555.0,megawatts
+2023,IL,Illinois,BAT,Battery,95.8,megawatts
+2023,IL,Illinois,COL,Coal,6369.8,megawatts
+2023,IL,Illinois,HYC,Hydroelectric,20.9,megawatts
+2023,IL,Illinois,NG,Natural Gas,13904.8,megawatts
+2023,IL,Illinois,NGCC,Natural Gas - CC,5233.2,megawatts
+2023,IL,Illinois,NGGT,Natural Gas - GT,8432.2,megawatts
+2023,IL,Illinois,NGIC,Natural Gas - IC,79.1,megawatts
+2023,IL,Illinois,NGST,Natural Gas - ST,160.3,megawatts
+2023,IL,Illinois,NUC,Nuclear,11567.6,megawatts
+2023,IL,Illinois,OT,Other,78.0,megawatts
+2023,IL,Illinois,OBM,Other Biomass,41.8,megawatts
+2023,IL,Illinois,OOG,Other Gas,36.5,megawatts
+2023,IL,Illinois,PET,Petroleum,325.0,megawatts
+2023,IL,Illinois,PETGT,Petroleum - GT,305.0,megawatts
+2023,IL,Illinois,PETIC,Petroleum - IC,20.0,megawatts
+2023,IL,Illinois,SOL,Solar,1247.4,megawatts
+2023,IL,Illinois,SOLPV,Solar - PV,1247.4,megawatts
+2023,IL,Illinois,WND,Wind,7867.4,megawatts
+2023,IL,Illinois,ALL,All,45419.2,megawatts
+2023,IL,Illinois,BAT,Battery,96.1,megawatts
+2023,IL,Illinois,COL,Coal,6853.5,megawatts
+2023,IL,Illinois,HYC,Hydroelectric,32.9,megawatts
+2023,IL,Illinois,NG,Natural Gas,16917.1,megawatts
+2023,IL,Illinois,NGCC,Natural Gas - CC,5823.1,megawatts
+2023,IL,Illinois,NGGT,Natural Gas - GT,10721.0,megawatts
+2023,IL,Illinois,NGIC,Natural Gas - IC,184.5,megawatts
+2023,IL,Illinois,NGST,Natural Gas - ST,188.5,megawatts
+2023,IL,Illinois,NUC,Nuclear,11567.6,megawatts
+2023,IL,Illinois,OT,Other,78.0,megawatts
+2023,IL,Illinois,OBM,Other Biomass,55.2,megawatts
+2023,IL,Illinois,OOG,Other Gas,36.5,megawatts
+2023,IL,Illinois,PET,Petroleum,659.9,megawatts
+2023,IL,Illinois,PETGT,Petroleum - GT,362.6,megawatts
+2023,IL,Illinois,PETIC,Petroleum - IC,297.3,megawatts
+2023,IL,Illinois,SOL,Solar,1248.7,megawatts
+2023,IL,Illinois,SOLPV,Solar - PV,1248.7,megawatts
+2023,IL,Illinois,WND,Wind,7873.7,megawatts
+2023,IN,Indiana,ALL,All,18204.5,megawatts
+2023,IN,Indiana,BAT,Battery,36.0,megawatts
+2023,IN,Indiana,COL,Coal,12126.9,megawatts
+2023,IN,Indiana,HYC,Hydroelectric,69.1,megawatts
+2023,IN,Indiana,NG,Natural Gas,5090.1,megawatts
+2023,IN,Indiana,NGCC,Natural Gas - CC,1481.6,megawatts
+2023,IN,Indiana,NGGT,Natural Gas - GT,2951.8,megawatts
+2023,IN,Indiana,NGIC,Natural Gas - IC,38.7,megawatts
+2023,IN,Indiana,NGST,Natural Gas - ST,618.0,megawatts
+2023,IN,Indiana,OBM,Other Biomass,26.2,megawatts
+2023,IN,Indiana,OOG,Other Gas,12.0,megawatts
+2023,IN,Indiana,PET,Petroleum,70.8,megawatts
+2023,IN,Indiana,PETGT,Petroleum - GT,37.0,megawatts
+2023,IN,Indiana,PETIC,Petroleum - IC,33.8,megawatts
+2023,IN,Indiana,SOL,Solar,773.4,megawatts
+2023,IN,Indiana,SOLPV,Solar - PV,773.4,megawatts
+2023,IN,Indiana,ALL,All,8373.8,megawatts
+2023,IN,Indiana,COL,Coal,720.3,megawatts
+2023,IN,Indiana,HYC,Hydroelectric,2.5,megawatts
+2023,IN,Indiana,NG,Natural Gas,3026.8,megawatts
+2023,IN,Indiana,NGCC,Natural Gas - CC,2418.0,megawatts
+2023,IN,Indiana,NGGT,Natural Gas - GT,414.1,megawatts
+2023,IN,Indiana,NGIC,Natural Gas - IC,10.1,megawatts
+2023,IN,Indiana,NGST,Natural Gas - ST,184.6,megawatts
+2023,IN,Indiana,OT,Other,88.0,megawatts
+2023,IN,Indiana,OBM,Other Biomass,23.5,megawatts
+2023,IN,Indiana,OOG,Other Gas,533.1,megawatts
+2023,IN,Indiana,PET,Petroleum,25.0,megawatts
+2023,IN,Indiana,PETIC,Petroleum - IC,25.0,megawatts
+2023,IN,Indiana,SOL,Solar,515.5,megawatts
+2023,IN,Indiana,SOLPV,Solar - PV,515.5,megawatts
+2023,IN,Indiana,WND,Wind,3439.1,megawatts
+2023,IN,Indiana,ALL,All,26578.3,megawatts
+2023,IN,Indiana,BAT,Battery,36.0,megawatts
+2023,IN,Indiana,COL,Coal,12847.2,megawatts
+2023,IN,Indiana,HYC,Hydroelectric,71.6,megawatts
+2023,IN,Indiana,NG,Natural Gas,8116.9,megawatts
+2023,IN,Indiana,NGCC,Natural Gas - CC,3899.6,megawatts
+2023,IN,Indiana,NGGT,Natural Gas - GT,3365.9,megawatts
+2023,IN,Indiana,NGIC,Natural Gas - IC,48.8,megawatts
+2023,IN,Indiana,NGST,Natural Gas - ST,802.6,megawatts
+2023,IN,Indiana,OT,Other,88.0,megawatts
+2023,IN,Indiana,OBM,Other Biomass,49.7,megawatts
+2023,IN,Indiana,OOG,Other Gas,545.1,megawatts
+2023,IN,Indiana,PET,Petroleum,95.8,megawatts
+2023,IN,Indiana,PETGT,Petroleum - GT,37.0,megawatts
+2023,IN,Indiana,PETIC,Petroleum - IC,58.8,megawatts
+2023,IN,Indiana,SOL,Solar,1288.9,megawatts
+2023,IN,Indiana,SOLPV,Solar - PV,1288.9,megawatts
+2023,IN,Indiana,WND,Wind,3439.1,megawatts
+2023,KS,Kansas,ALL,All,10902.5,megawatts
+2023,KS,Kansas,COL,Coal,4524.7,megawatts
+2023,KS,Kansas,NG,Natural Gas,3775.1,megawatts
+2023,KS,Kansas,NGCC,Natural Gas - CC,247.0,megawatts
+2023,KS,Kansas,NGGT,Natural Gas - GT,2137.5,megawatts
+2023,KS,Kansas,NGIC,Natural Gas - IC,590.5,megawatts
+2023,KS,Kansas,NGST,Natural Gas - ST,800.1,megawatts
+2023,KS,Kansas,NUC,Nuclear,1176.7,megawatts
+2023,KS,Kansas,PET,Petroleum,544.7,megawatts
+2023,KS,Kansas,PETGT,Petroleum - GT,223.5,megawatts
+2023,KS,Kansas,PETIC,Petroleum - IC,321.2,megawatts
+2023,KS,Kansas,SOL,Solar,8.8,megawatts
+2023,KS,Kansas,SOLPV,Solar - PV,8.8,megawatts
+2023,KS,Kansas,WND,Wind,872.5,megawatts
+2023,KS,Kansas,ALL,All,8294.9,megawatts
+2023,KS,Kansas,HYC,Hydroelectric,7.0,megawatts
+2023,KS,Kansas,NG,Natural Gas,76.6,megawatts
+2023,KS,Kansas,NGGT,Natural Gas - GT,70.9,megawatts
+2023,KS,Kansas,NGST,Natural Gas - ST,5.7,megawatts
+2023,KS,Kansas,OT,Other,0.8,megawatts
+2023,KS,Kansas,OBM,Other Biomass,9.0,megawatts
+2023,KS,Kansas,SOL,Solar,31.3,megawatts
+2023,KS,Kansas,SOLPV,Solar - PV,31.3,megawatts
+2023,OR,Oregon,NGCC,Natural Gas - CC,1811.5,megawatts
+2023,OR,Oregon,NGGT,Natural Gas - GT,24.0,megawatts
+2023,OR,Oregon,NGIC,Natural Gas - IC,224.4,megawatts
+2023,OR,Oregon,OBM,Other Biomass,8.8,megawatts
+2023,OR,Oregon,SOL,Solar,3.4,megawatts
+2023,OR,Oregon,SOLPV,Solar - PV,3.4,megawatts
+2023,OR,Oregon,WND,Wind,650.2,megawatts
+2023,OR,Oregon,ALL,All,6445.2,megawatts
+2023,OR,Oregon,BAT,Battery,30.0,megawatts
+2023,OR,Oregon,GEO,Geothermal,17.7,megawatts
+2023,OR,Oregon,HYC,Hydroelectric,68.7,megawatts
+2023,OR,Oregon,NG,Natural Gas,1702.5,megawatts
+2023,OR,Oregon,NGCC,Natural Gas - CC,1597.7,megawatts
+2023,OR,Oregon,NGGT,Natural Gas - GT,100.0,megawatts
+2023,OR,Oregon,NGIC,Natural Gas - IC,4.8,megawatts
+2023,OR,Oregon,OBM,Other Biomass,43.8,megawatts
+2023,OR,Oregon,PET,Petroleum,6.6,megawatts
+2023,OR,Oregon,PETIC,Petroleum - IC,6.6,megawatts
+2023,OR,Oregon,SOL,Solar,1007.3,megawatts
+2023,OR,Oregon,SOLPV,Solar - PV,1007.3,megawatts
+2023,OR,Oregon,WND,Wind,3326.3,megawatts
+2023,OR,Oregon,WOO,Wood,242.3,megawatts
+2023,OR,Oregon,ALL,All,17468.8,megawatts
+2023,OR,Oregon,BAT,Battery,35.0,megawatts
+2023,OR,Oregon,GEO,Geothermal,19.5,megawatts
+2023,OR,Oregon,HYC,Hydroelectric,8363.2,megawatts
+2023,OR,Oregon,NG,Natural Gas,3762.4,megawatts
+2023,OR,Oregon,NGCC,Natural Gas - CC,3409.2,megawatts
+2023,SC,South Carolina,PET,Petroleum,207.0,megawatts
+2023,SC,South Carolina,PETGT,Petroleum - GT,157.0,megawatts
+2023,SC,South Carolina,PETIC,Petroleum - IC,50.0,megawatts
+2023,SC,South Carolina,HPS,Pumped Storage,2956.0,megawatts
+2023,SC,South Carolina,SOL,Solar,4.8,megawatts
+2023,SC,South Carolina,SOLPV,Solar - PV,4.8,megawatts
+2023,SC,South Carolina,ALL,All,3028.0,megawatts
+2023,SC,South Carolina,BAT,Battery,22.0,megawatts
+2023,SC,South Carolina,HYC,Hydroelectric,31.3,megawatts
+2023,SC,South Carolina,NG,Natural Gas,976.8,megawatts
+2023,SC,South Carolina,NGCC,Natural Gas - CC,86.0,megawatts
+2023,SC,South Carolina,NGGT,Natural Gas - GT,870.8,megawatts
+2023,SC,South Carolina,NGST,Natural Gas - ST,20.0,megawatts
+2023,SC,South Carolina,OBM,Other Biomass,13.0,megawatts
+2023,SC,South Carolina,PET,Petroleum,9.6,megawatts
+2023,SC,South Carolina,PETIC,Petroleum - IC,9.6,megawatts
+2023,SC,South Carolina,SOL,Solar,1552.7,megawatts
+2023,SC,South Carolina,SOLPV,Solar - PV,1552.7,megawatts
+2023,SC,South Carolina,WOO,Wood,422.6,megawatts
+2023,SC,South Carolina,ALL,All,24421.8,megawatts
+2023,SC,South Carolina,BAT,Battery,22.0,megawatts
+2023,SC,South Carolina,COL,Coal,4749.0,megawatts
+2023,SC,South Carolina,HYC,Hydroelectric,1294.0,megawatts
+2023,SC,South Carolina,NG,Natural Gas,6560.7,megawatts
+2023,SC,South Carolina,NGCC,Natural Gas - CC,3252.0,megawatts
+2023,SC,South Carolina,NGGT,Natural Gas - GT,2528.7,megawatts
+2023,SC,South Carolina,NGST,Natural Gas - ST,780.0,megawatts
+2023,SC,South Carolina,NUC,Nuclear,6600.3,megawatts
+2023,SC,South Carolina,OBM,Other Biomass,43.1,megawatts
+2023,SC,South Carolina,PET,Petroleum,216.6,megawatts
+2023,SC,South Carolina,PETGT,Petroleum - GT,157.0,megawatts
+2023,SC,South Carolina,PETIC,Petroleum - IC,59.6,megawatts
+2023,SC,South Carolina,HPS,Pumped Storage,2956.0,megawatts
+2023,SC,South Carolina,SOL,Solar,1557.5,megawatts
+2023,SC,South Carolina,SOLPV,Solar - PV,1557.5,megawatts
+2023,SC,South Carolina,WOO,Wood,422.6,megawatts
+2023,SD,South Dakota,ALL,All,3989.1,megawatts
+2023,SD,South Dakota,COL,Coal,475.0,megawatts
+2023,SD,South Dakota,HYC,Hydroelectric,1598.0,megawatts
+2023,SD,South Dakota,NG,Natural Gas,1252.6,megawatts
+2023,SD,South Dakota,NGCC,Natural Gas - CC,295.0,megawatts
+2023,SD,South Dakota,NGGT,Natural Gas - GT,893.7,megawatts
+2023,SD,South Dakota,NGIC,Natural Gas - IC,63.9,megawatts
+2023,SD,South Dakota,PET,Petroleum,210.9,megawatts
+2023,SD,South Dakota,PETGT,Petroleum - GT,184.4,megawatts
+2023,SD,South Dakota,PETIC,Petroleum - IC,26.5,megawatts
+2023,SD,South Dakota,WND,Wind,452.6,megawatts
+2023,SD,South Dakota,ALL,All,2809.9,megawatts
+2023,SD,South Dakota,BAT,Battery,0.8,megawatts
+2023,SD,South Dakota,NG,Natural Gas,7.5,megawatts
+2023,NH,New Hampshire,BAT,Battery,14.0,megawatts
+2023,NH,New Hampshire,COL,Coal,533.9,megawatts
+2023,NH,New Hampshire,HYC,Hydroelectric,501.4,megawatts
+2023,NH,New Hampshire,NG,Natural Gas,1232.3,megawatts
+2023,NH,New Hampshire,NGCC,Natural Gas - CC,1228.5,megawatts
+2023,NH,New Hampshire,NGGT,Natural Gas - GT,3.8,megawatts
+2023,NH,New Hampshire,NUC,Nuclear,1245.7,megawatts
+2023,NH,New Hampshire,OBM,Other Biomass,31.1,megawatts
+2023,NH,New Hampshire,PET,Petroleum,494.2,megawatts
+2023,NH,New Hampshire,PETGT,Petroleum - GT,82.1,megawatts
+2023,NH,New Hampshire,PETIC,Petroleum - IC,4.9,megawatts
+2023,NH,New Hampshire,PETST,Petroleum - ST,407.2,megawatts
+2023,NH,New Hampshire,SOL,Solar,2.4,megawatts
+2023,NH,New Hampshire,SOLPV,Solar - PV,2.4,megawatts
+2023,NH,New Hampshire,WND,Wind,211.9,megawatts
+2023,NH,New Hampshire,WOO,Wood,194.7,megawatts
+2023,NH,New Hampshire,ALL,All,4466.7,megawatts
+2023,NH,New Hampshire,BAT,Battery,14.0,megawatts
+2023,NH,New Hampshire,COL,Coal,533.9,megawatts
+2023,NH,New Hampshire,HYC,Hydroelectric,506.5,megawatts
+2023,NH,New Hampshire,NG,Natural Gas,1232.3,megawatts
+2023,NH,New Hampshire,NGCC,Natural Gas - CC,1228.5,megawatts
+2023,NH,New Hampshire,NGGT,Natural Gas - GT,3.8,megawatts
+2023,NH,New Hampshire,NUC,Nuclear,1245.7,megawatts
+2023,NH,New Hampshire,OBM,Other Biomass,31.1,megawatts
+2023,NH,New Hampshire,PET,Petroleum,494.2,megawatts
+2023,NH,New Hampshire,PETGT,Petroleum - GT,82.1,megawatts
+2023,NH,New Hampshire,PETIC,Petroleum - IC,4.9,megawatts
+2023,NH,New Hampshire,PETST,Petroleum - ST,407.2,megawatts
+2023,NH,New Hampshire,SOL,Solar,2.4,megawatts
+2023,NH,New Hampshire,SOLPV,Solar - PV,2.4,megawatts
+2023,NH,New Hampshire,WND,Wind,211.9,megawatts
+2023,NH,New Hampshire,WOO,Wood,194.7,megawatts
+2023,NJ,New Jersey,ALL,All,206.0,megawatts
+2023,NJ,New Jersey,BAT,Battery,2.1,megawatts
+2023,NJ,New Jersey,NG,Natural Gas,110.0,megawatts
+2023,NJ,New Jersey,NGGT,Natural Gas - GT,110.0,megawatts
+2023,NJ,New Jersey,PET,Petroleum,6.0,megawatts
+2023,NJ,New Jersey,PETIC,Petroleum - IC,6.0,megawatts
+2023,NJ,New Jersey,SOL,Solar,87.9,megawatts
+2023,NJ,New Jersey,SOLPV,Solar - PV,87.9,megawatts
+2023,NJ,New Jersey,ALL,All,16632.2,megawatts
+2023,NJ,New Jersey,BAT,Battery,67.6,megawatts
+2023,NJ,New Jersey,HYC,Hydroelectric,12.3,megawatts
+2023,NJ,New Jersey,NG,Natural Gas,11068.4,megawatts
+2023,SD,South Dakota,NGST,Natural Gas - ST,7.5,megawatts
+2023,SD,South Dakota,PET,Petroleum,3.2,megawatts
+2023,SD,South Dakota,PETIC,Petroleum - IC,3.2,megawatts
+2023,SD,South Dakota,SOL,Solar,81.0,megawatts
+2023,SD,South Dakota,SOLPV,Solar - PV,81.0,megawatts
+2023,SD,South Dakota,WND,Wind,2712.0,megawatts
+2023,SD,South Dakota,WOO,Wood,5.4,megawatts
+2023,SD,South Dakota,ALL,All,6799.0,megawatts
+2023,SD,South Dakota,BAT,Battery,0.8,megawatts
+2023,SD,South Dakota,COL,Coal,475.0,megawatts
+2023,SD,South Dakota,HYC,Hydroelectric,1598.0,megawatts
+2023,SD,South Dakota,NG,Natural Gas,1260.1,megawatts
+2023,SD,South Dakota,NGCC,Natural Gas - CC,295.0,megawatts
+2023,SD,South Dakota,NGGT,Natural Gas - GT,893.7,megawatts
+2023,SD,South Dakota,NGIC,Natural Gas - IC,63.9,megawatts
+2023,SD,South Dakota,NGST,Natural Gas - ST,7.5,megawatts
+2023,SD,South Dakota,PET,Petroleum,214.1,megawatts
+2023,SD,South Dakota,PETGT,Petroleum - GT,184.4,megawatts
+2023,SD,South Dakota,PETIC,Petroleum - IC,29.7,megawatts
+2023,SD,South Dakota,SOL,Solar,81.0,megawatts
+2023,SD,South Dakota,SOLPV,Solar - PV,81.0,megawatts
+2023,SD,South Dakota,WND,Wind,3164.6,megawatts
+2023,SD,South Dakota,WOO,Wood,5.4,megawatts
+2023,TN,Tennessee,ALL,All,19634.2,megawatts
+2023,TN,Tennessee,COL,Coal,4844.0,megawatts
+2023,TN,Tennessee,HYC,Hydroelectric,2401.6,megawatts
+2023,TN,Tennessee,NG,Natural Gas,5777.5,megawatts
+2023,TN,Tennessee,NGCC,Natural Gas - CC,2455.1,megawatts
+2023,TN,Tennessee,NGGT,Natural Gas - GT,3322.4,megawatts
+2023,TN,Tennessee,NUC,Nuclear,4522.7,megawatts
+2023,TN,Tennessee,OBM,Other Biomass,1.8,megawatts
+2023,TN,Tennessee,PET,Petroleum,466.8,megawatts
+2023,TN,Tennessee,PETGT,Petroleum - GT,427.2,megawatts
+2023,TN,Tennessee,PETIC,Petroleum - IC,39.6,megawatts
+2023,TN,Tennessee,HPS,Pumped Storage,1616.3,megawatts
+2023,TN,Tennessee,SOL,Solar,1.4,megawatts
+2023,TN,Tennessee,SOLPV,Solar - PV,1.4,megawatts
+2023,TN,Tennessee,WND,Wind,2.1,megawatts
+2023,TN,Tennessee,ALL,All,1289.7,megawatts
+2023,TN,Tennessee,COL,Coal,110.5,megawatts
+2023,TN,Tennessee,HYC,Hydroelectric,207.0,megawatts
+2023,TN,Tennessee,NG,Natural Gas,216.4,megawatts
+2023,TN,Tennessee,NGGT,Natural Gas - GT,82.9,megawatts
+2023,TN,Tennessee,NGIC,Natural Gas - IC,3.2,megawatts
+2023,TN,Tennessee,NGST,Natural Gas - ST,130.3,megawatts
+2023,TN,Tennessee,OBM,Other Biomass,7.6,megawatts
+2023,TN,Tennessee,PET,Petroleum,3.6,megawatts
+2023,TN,Tennessee,PETIC,Petroleum - IC,3.6,megawatts
+2023,TN,Tennessee,SOL,Solar,582.1,megawatts
+2023,TN,Tennessee,SOLPV,Solar - PV,582.1,megawatts
+2023,TN,Tennessee,WND,Wind,27.0,megawatts
+2023,TN,Tennessee,WOO,Wood,135.5,megawatts
+2023,TN,Tennessee,ALL,All,20923.9,megawatts
+2023,TN,Tennessee,COL,Coal,4954.5,megawatts
+2023,TN,Tennessee,HYC,Hydroelectric,2608.6,megawatts
+2023,TN,Tennessee,NG,Natural Gas,5993.9,megawatts
+2023,TN,Tennessee,NGCC,Natural Gas - CC,2455.1,megawatts
+2023,TN,Tennessee,NGGT,Natural Gas - GT,3405.3,megawatts
+2023,TN,Tennessee,NGIC,Natural Gas - IC,3.2,megawatts
+2023,TN,Tennessee,NGST,Natural Gas - ST,130.3,megawatts
+2023,TN,Tennessee,NUC,Nuclear,4522.7,megawatts
+2023,TN,Tennessee,OBM,Other Biomass,9.4,megawatts
+2023,TN,Tennessee,PET,Petroleum,470.4,megawatts
+2023,TN,Tennessee,PETGT,Petroleum - GT,427.2,megawatts
+2023,TN,Tennessee,PETIC,Petroleum - IC,43.2,megawatts
+2023,TN,Tennessee,HPS,Pumped Storage,1616.3,megawatts
+2023,TN,Tennessee,SOL,Solar,583.5,megawatts
+2023,TN,Tennessee,SOLPV,Solar - PV,583.5,megawatts
+2023,TN,Tennessee,WND,Wind,29.1,megawatts
+2023,MS,Mississippi,PETIC,Petroleum - IC,9.0,megawatts
+2023,MS,Mississippi,SOL,Solar,101.5,megawatts
+2023,MS,Mississippi,SOLPV,Solar - PV,101.5,megawatts
+2023,MS,Mississippi,ALL,All,1102.6,megawatts
+2023,MS,Mississippi,COL,Coal,440.0,megawatts
+2023,MS,Mississippi,NG,Natural Gas,34.7,megawatts
+2023,MS,Mississippi,NGGT,Natural Gas - GT,34.7,megawatts
+2023,MS,Mississippi,OT,Other,1.4,megawatts
+2023,MS,Mississippi,OBM,Other Biomass,1.6,megawatts
+2023,MS,Mississippi,SOL,Solar,324.1,megawatts
+2023,MS,Mississippi,SOLPV,Solar - PV,324.1,megawatts
+2023,MS,Mississippi,WOO,Wood,300.8,megawatts
+2023,MS,Mississippi,ALL,All,14833.0,megawatts
+2023,NJ,New Jersey,NGCC,Natural Gas - CC,8374.0,megawatts
+2023,NJ,New Jersey,NGGT,Natural Gas - GT,2624.5,megawatts
+2023,NJ,New Jersey,NGIC,Natural Gas - IC,35.8,megawatts
+2023,NJ,New Jersey,NGOTH,Natural Gas - OTH,12.6,megawatts
+2023,NJ,New Jersey,NGST,Natural Gas - ST,21.5,megawatts
+2023,NJ,New Jersey,NUC,Nuclear,3456.7,megawatts
+2023,NJ,New Jersey,OT,Other,11.2,megawatts
+2023,NJ,New Jersey,OBM,Other Biomass,188.7,megawatts
+2023,NJ,New Jersey,OOG,Other Gas,29.0,megawatts
+2023,NJ,New Jersey,PET,Petroleum,295.7,megawatts
+2023,NJ,New Jersey,PETGT,Petroleum - GT,255.3,megawatts
+2023,NJ,New Jersey,PETIC,Petroleum - IC,28.8,megawatts
+2023,NJ,New Jersey,PETOTH,Petroleum - OTH,11.6,megawatts
+2023,NJ,New Jersey,HPS,Pumped Storage,415.4,megawatts
+2023,NJ,New Jersey,SOL,Solar,1079.6,megawatts
+2023,NJ,New Jersey,SOLPV,Solar - PV,1079.6,megawatts
+2023,NJ,New Jersey,WND,Wind,7.6,megawatts
+2023,NJ,New Jersey,ALL,All,16838.2,megawatts
+2023,NJ,New Jersey,BAT,Battery,69.7,megawatts
+2023,NJ,New Jersey,HYC,Hydroelectric,12.3,megawatts
+2023,NJ,New Jersey,NG,Natural Gas,11178.4,megawatts
+2023,NJ,New Jersey,NGCC,Natural Gas - CC,8374.0,megawatts
+2023,NJ,New Jersey,NGGT,Natural Gas - GT,2734.5,megawatts
+2023,NJ,New Jersey,NGIC,Natural Gas - IC,35.8,megawatts
+2023,NJ,New Jersey,NGOTH,Natural Gas - OTH,12.6,megawatts
+2023,NJ,New Jersey,NGST,Natural Gas - ST,21.5,megawatts
+2023,NJ,New Jersey,NUC,Nuclear,3456.7,megawatts
+2023,NJ,New Jersey,OT,Other,11.2,megawatts
+2023,NJ,New Jersey,OBM,Other Biomass,188.7,megawatts
+2023,NJ,New Jersey,OOG,Other Gas,29.0,megawatts
+2023,NJ,New Jersey,PET,Petroleum,301.7,megawatts
+2023,NJ,New Jersey,PETGT,Petroleum - GT,255.3,megawatts
+2023,NJ,New Jersey,PETIC,Petroleum - IC,34.8,megawatts
+2023,NJ,New Jersey,PETOTH,Petroleum - OTH,11.6,megawatts
+2023,NJ,New Jersey,HPS,Pumped Storage,415.4,megawatts
+2023,NJ,New Jersey,SOL,Solar,1167.5,megawatts
+2023,NJ,New Jersey,SOLPV,Solar - PV,1167.5,megawatts
+2023,NJ,New Jersey,WND,Wind,7.6,megawatts
+2023,NM,New Mexico,ALL,All,5089.4,megawatts
+2023,NM,New Mexico,BAT,Battery,18.0,megawatts
+2023,NM,New Mexico,COL,Coal,1540.0,megawatts
+2023,NM,New Mexico,HYC,Hydroelectric,82.7,megawatts
+2023,NM,New Mexico,NG,Natural Gas,2470.4,megawatts
+2023,NM,New Mexico,NGCC,Natural Gas - CC,855.6,megawatts
+2023,NM,New Mexico,NGGT,Natural Gas - GT,784.3,megawatts
+2023,NM,New Mexico,NGIC,Natural Gas - IC,43.5,megawatts
+2023,NM,New Mexico,NGST,Natural Gas - ST,787.0,megawatts
+2023,NM,New Mexico,PET,Petroleum,17.0,megawatts
+2023,NM,New Mexico,PETGT,Petroleum - GT,17.0,megawatts
+2023,NM,New Mexico,SOL,Solar,189.5,megawatts
+2023,NM,New Mexico,SOLPV,Solar - PV,189.5,megawatts
+2023,NM,New Mexico,WND,Wind,771.8,megawatts
+2023,NM,New Mexico,ALL,All,5634.8,megawatts
+2023,NM,New Mexico,BAT,Battery,221.0,megawatts
+2023,NM,New Mexico,GEO,Geothermal,8.6,megawatts
+2023,NM,New Mexico,NG,Natural Gas,792.7,megawatts
+2023,NM,New Mexico,NGCC,Natural Gas - CC,628.5,megawatts
+2023,NM,New Mexico,NGGT,Natural Gas - GT,161.0,megawatts
+2023,NM,New Mexico,NGIC,Natural Gas - IC,3.2,megawatts
+2023,NM,New Mexico,OT,Other,0.7,megawatts
+2023,NM,New Mexico,OBM,Other Biomass,3.2,megawatts
+2023,NM,New Mexico,PET,Petroleum,29.0,megawatts
+2023,NM,New Mexico,PETIC,Petroleum - IC,29.0,megawatts
+2023,NM,New Mexico,SOL,Solar,942.4,megawatts
+2023,NM,New Mexico,SOLPV,Solar - PV,942.4,megawatts
+2023,NM,New Mexico,WND,Wind,3637.2,megawatts
+2023,NM,New Mexico,ALL,All,10724.2,megawatts
+2023,NM,New Mexico,BAT,Battery,239.0,megawatts
+2023,NM,New Mexico,COL,Coal,1540.0,megawatts
+2023,NM,New Mexico,GEO,Geothermal,8.6,megawatts
+2023,NM,New Mexico,HYC,Hydroelectric,82.7,megawatts
+2023,NM,New Mexico,NG,Natural Gas,3263.1,megawatts
+2023,NM,New Mexico,NGCC,Natural Gas - CC,1484.1,megawatts
+2023,NM,New Mexico,NGGT,Natural Gas - GT,945.3,megawatts
+2023,NM,New Mexico,NGIC,Natural Gas - IC,46.7,megawatts
+2023,NM,New Mexico,NGST,Natural Gas - ST,787.0,megawatts
+2023,NM,New Mexico,OT,Other,0.7,megawatts
+2023,NM,New Mexico,OBM,Other Biomass,3.2,megawatts
+2023,NM,New Mexico,PET,Petroleum,46.0,megawatts
+2023,NM,New Mexico,PETGT,Petroleum - GT,17.0,megawatts
+2023,NM,New Mexico,PETIC,Petroleum - IC,29.0,megawatts
+2023,KY,Kentucky,SOL,Solar,82.3,megawatts
+2023,KY,Kentucky,SOLPV,Solar - PV,82.3,megawatts
+2023,KY,Kentucky,WOO,Wood,52.3,megawatts
+2023,LA,Louisiana,ALL,All,16732.0,megawatts
+2023,LA,Louisiana,COL,Coal,1009.5,megawatts
+2023,LA,Louisiana,NG,Natural Gas,12644.0,megawatts
+2023,LA,Louisiana,NGCC,Natural Gas - CC,6565.7,megawatts
+2023,LA,Louisiana,NGGT,Natural Gas - GT,1083.7,megawatts
+2023,LA,Louisiana,NGIC,Natural Gas - IC,191.8,megawatts
+2023,LA,Louisiana,NGST,Natural Gas - ST,4802.8,megawatts
+2023,LA,Louisiana,NUC,Nuclear,2136.9,megawatts
+2023,LA,Louisiana,OT,Other,43.4,megawatts
+2023,LA,Louisiana,PET,Petroleum,873.7,megawatts
+2023,LA,Louisiana,PETGT,Petroleum - GT,32.1,megawatts
+2023,LA,Louisiana,PETIC,Petroleum - IC,14.0,megawatts
+2023,LA,Louisiana,PETST,Petroleum - ST,827.6,megawatts
+2023,LA,Louisiana,SOL,Solar,24.5,megawatts
+2023,LA,Louisiana,SOLPV,Solar - PV,24.5,megawatts
+2023,LA,Louisiana,ALL,All,8231.3,megawatts
+2023,LA,Louisiana,COL,Coal,1060.0,megawatts
+2023,LA,Louisiana,HYC,Hydroelectric,192.0,megawatts
+2023,LA,Louisiana,NG,Natural Gas,5750.3,megawatts
+2023,LA,Louisiana,NGCC,Natural Gas - CC,3122.3,megawatts
+2023,LA,Louisiana,NGGT,Natural Gas - GT,1750.5,megawatts
+2023,LA,Louisiana,NGIC,Natural Gas - IC,24.7,megawatts
+2023,LA,Louisiana,NGST,Natural Gas - ST,852.8,megawatts
+2023,LA,Louisiana,OT,Other,315.7,megawatts
+2023,LA,Louisiana,OBM,Other Biomass,14.1,megawatts
+2023,LA,Louisiana,OOG,Other Gas,167.6,megawatts
+2023,LA,Louisiana,PET,Petroleum,3.6,megawatts
+2023,LA,Louisiana,PETIC,Petroleum - IC,3.6,megawatts
+2023,LA,Louisiana,SOL,Solar,320.0,megawatts
+2023,LA,Louisiana,SOLPV,Solar - PV,320.0,megawatts
+2023,LA,Louisiana,WOO,Wood,408.0,megawatts
+2023,LA,Louisiana,ALL,All,24963.3,megawatts
+2023,LA,Louisiana,COL,Coal,2069.5,megawatts
+2023,LA,Louisiana,HYC,Hydroelectric,192.0,megawatts
+2023,LA,Louisiana,NG,Natural Gas,18394.3,megawatts
+2023,LA,Louisiana,NGCC,Natural Gas - CC,9688.0,megawatts
+2023,LA,Louisiana,NGGT,Natural Gas - GT,2834.2,megawatts
+2023,LA,Louisiana,NGIC,Natural Gas - IC,216.5,megawatts
+2023,MS,Mississippi,BAT,Battery,1.5,megawatts
+2023,MS,Mississippi,COL,Coal,1444.0,megawatts
+2023,MS,Mississippi,NG,Natural Gas,11266.1,megawatts
+2023,MS,Mississippi,NGCC,Natural Gas - CC,8384.5,megawatts
+2023,MS,Mississippi,NGGT,Natural Gas - GT,1369.3,megawatts
+2023,MS,Mississippi,NGIC,Natural Gas - IC,25.8,megawatts
+2023,MS,Mississippi,NGST,Natural Gas - ST,1486.5,megawatts
+2023,MS,Mississippi,NUC,Nuclear,1383.0,megawatts
+2023,MS,Mississippi,OT,Other,1.4,megawatts
+2023,MS,Mississippi,OBM,Other Biomass,1.6,megawatts
+2023,MS,Mississippi,PET,Petroleum,9.0,megawatts
+2023,MS,Mississippi,PETIC,Petroleum - IC,9.0,megawatts
+2023,MS,Mississippi,SOL,Solar,425.6,megawatts
+2023,MS,Mississippi,SOLPV,Solar - PV,425.6,megawatts
+2023,MS,Mississippi,WOO,Wood,300.8,megawatts
+2023,MT,Montana,ALL,All,3447.5,megawatts
+2023,MT,Montana,HYC,Hydroelectric,2790.8,megawatts
+2023,MT,Montana,NG,Natural Gas,334.0,megawatts
+2023,MT,Montana,NGGT,Natural Gas - GT,315.8,megawatts
+2023,MT,Montana,NGIC,Natural Gas - IC,18.2,megawatts
+2023,MT,Montana,OBM,Other Biomass,3.2,megawatts
+2023,MT,Montana,WND,Wind,319.5,megawatts
+2023,MT,Montana,ALL,All,3250.4,megawatts
+2023,MT,Montana,COL,Coal,1626.5,megawatts
+2023,MT,Montana,HYC,Hydroelectric,34.2,megawatts
+2023,MT,Montana,NG,Natural Gas,54.0,megawatts
+2023,MT,Montana,NGIC,Natural Gas - IC,54.0,megawatts
+2023,MT,Montana,OT,Other,40.0,megawatts
+2023,MT,Montana,OOG,Other Gas,1.5,megawatts
+2023,MT,Montana,PET,Petroleum,52.0,megawatts
+2023,MT,Montana,PETST,Petroleum - ST,52.0,megawatts
+2023,MT,Montana,SOL,Solar,177.0,megawatts
+2023,MT,Montana,SOLPV,Solar - PV,177.0,megawatts
+2023,MT,Montana,WND,Wind,1262.2,megawatts
+2023,MT,Montana,WOO,Wood,3.0,megawatts
+2023,MT,Montana,ALL,All,6697.9,megawatts
+2023,MT,Montana,COL,Coal,1626.5,megawatts
+2023,MT,Montana,HYC,Hydroelectric,2825.0,megawatts
+2023,MT,Montana,NG,Natural Gas,388.0,megawatts
+2023,MT,Montana,NGGT,Natural Gas - GT,315.8,megawatts
+2023,MT,Montana,NGIC,Natural Gas - IC,72.2,megawatts
+2023,MT,Montana,OT,Other,40.0,megawatts
+2023,MT,Montana,OBM,Other Biomass,3.2,megawatts
+2023,MT,Montana,OOG,Other Gas,1.5,megawatts
+2023,MT,Montana,PET,Petroleum,52.0,megawatts
+2023,MT,Montana,PETST,Petroleum - ST,52.0,megawatts
+2023,MT,Montana,SOL,Solar,177.0,megawatts
+2023,MT,Montana,SOLPV,Solar - PV,177.0,megawatts
+2023,MT,Montana,WND,Wind,1581.7,megawatts
+2023,MT,Montana,WOO,Wood,3.0,megawatts
+2023,NC,North Carolina,ALL,All,26630.6,megawatts
+2023,NC,North Carolina,BAT,Battery,46.3,megawatts
+2023,NC,North Carolina,COL,Coal,4552.0,megawatts
+2023,NC,North Carolina,HYC,Hydroelectric,1795.7,megawatts
+2023,NC,North Carolina,NG,Natural Gas,13984.0,megawatts
+2023,NC,North Carolina,NGCC,Natural Gas - CC,4594.0,megawatts
+2023,NC,North Carolina,NGGT,Natural Gas - GT,4754.0,megawatts
+2023,NC,North Carolina,NGST,Natural Gas - ST,4636.0,megawatts
+2023,NC,North Carolina,NUC,Nuclear,5149.6,megawatts
+2023,NC,North Carolina,PET,Petroleum,425.7,megawatts
+2023,NC,North Carolina,PETGT,Petroleum - GT,176.0,megawatts
+2023,NC,North Carolina,PETIC,Petroleum - IC,95.1,megawatts
+2023,NC,North Carolina,PETOTH,Petroleum - OTH,154.6,megawatts
+2023,NC,North Carolina,HPS,Pumped Storage,86.0,megawatts
+2023,NC,North Carolina,SOL,Solar,591.3,megawatts
+2023,NC,North Carolina,SOLPV,Solar - PV,591.3,megawatts
+2023,NC,North Carolina,ALL,All,9232.9,megawatts
+2023,NC,North Carolina,BAT,Battery,12.0,megawatts
+2023,NC,North Carolina,HYC,Hydroelectric,214.8,megawatts
+2023,NC,North Carolina,NG,Natural Gas,2291.2,megawatts
+2023,NC,North Carolina,NGCC,Natural Gas - CC,985.0,megawatts
+2023,NC,North Carolina,NGGT,Natural Gas - GT,1276.5,megawatts
+2023,NC,North Carolina,NGST,Natural Gas - ST,29.7,megawatts
+2023,NC,North Carolina,OT,Other,54.0,megawatts
+2023,VT,Vermont,HYC,Hydroelectric,213.5,megawatts
+2023,VT,Vermont,SOL,Solar,107.2,megawatts
+2023,VT,Vermont,SOLPV,Solar - PV,107.2,megawatts
+2023,VT,Vermont,WND,Wind,80.0,megawatts
+2023,VT,Vermont,WOO,Wood,20.7,megawatts
+2023,VT,Vermont,ALL,All,855.7,megawatts
+2023,VT,Vermont,BAT,Battery,20.9,megawatts
+2023,VT,Vermont,HYC,Hydroelectric,332.2,megawatts
+2023,VT,Vermont,OBM,Other Biomass,7.5,megawatts
+2023,VT,Vermont,PET,Petroleum,126.0,megawatts
+2023,NM,New Mexico,SOL,Solar,1131.9,megawatts
+2023,NM,New Mexico,SOLPV,Solar - PV,1131.9,megawatts
+2023,NM,New Mexico,WND,Wind,4409.0,megawatts
+2023,NV,Nevada,ALL,All,8813.9,megawatts
+2023,NV,Nevada,BAT,Battery,230.0,megawatts
+2023,NV,Nevada,COL,Coal,522.0,megawatts
+2023,NV,Nevada,HYC,Hydroelectric,1039.4,megawatts
+2023,NV,Nevada,NG,Natural Gas,6935.0,megawatts
+2023,NV,Nevada,NGCC,Natural Gas - CC,5423.4,megawatts
+2023,NV,Nevada,NGGT,Natural Gas - GT,1177.6,megawatts
+2023,NV,Nevada,NGST,Natural Gas - ST,334.0,megawatts
+2023,NV,Nevada,OT,Other,6.5,megawatts
+2023,NV,Nevada,PET,Petroleum,6.0,megawatts
+2023,NV,Nevada,PETIC,Petroleum - IC,6.0,megawatts
+2023,NV,Nevada,SOL,Solar,75.0,megawatts
+2023,NV,Nevada,SOLPV,Solar - PV,75.0,megawatts
+2023,NV,Nevada,ALL,All,5722.0,megawatts
+2023,NV,Nevada,BAT,Battery,313.8,megawatts
+2023,NV,Nevada,COL,Coal,218.4,megawatts
+2023,NV,Nevada,GEO,Geothermal,659.0,megawatts
+2023,NV,Nevada,HYC,Hydroelectric,12.3,megawatts
+2023,NV,Nevada,NG,Natural Gas,400.9,megawatts
+2023,NV,Nevada,NGCC,Natural Gas - CC,279.6,megawatts
+2023,NV,Nevada,NGGT,Natural Gas - GT,8.0,megawatts
+2023,NV,Nevada,NGIC,Natural Gas - IC,113.3,megawatts
+2023,NV,Nevada,OBM,Other Biomass,9.8,megawatts
+2023,NV,Nevada,SOL,Solar,3957.8,megawatts
+2023,NV,Nevada,SOLPV,Solar - PV,3779.3,megawatts
+2023,NV,Nevada,SOLTH,Solar - TH,178.5,megawatts
+2023,NV,Nevada,WND,Wind,150.0,megawatts
+2023,NV,Nevada,ALL,All,14535.9,megawatts
+2023,NV,Nevada,BAT,Battery,543.8,megawatts
+2023,NV,Nevada,COL,Coal,740.4,megawatts
+2023,NV,Nevada,GEO,Geothermal,659.0,megawatts
+2023,NV,Nevada,HYC,Hydroelectric,1051.7,megawatts
+2023,NV,Nevada,NG,Natural Gas,7335.9,megawatts
+2023,LA,Louisiana,NGST,Natural Gas - ST,5655.6,megawatts
+2023,LA,Louisiana,NUC,Nuclear,2136.9,megawatts
+2023,LA,Louisiana,OT,Other,359.1,megawatts
+2023,LA,Louisiana,OBM,Other Biomass,14.1,megawatts
+2023,LA,Louisiana,OOG,Other Gas,167.6,megawatts
+2023,LA,Louisiana,PET,Petroleum,877.3,megawatts
+2023,LA,Louisiana,PETGT,Petroleum - GT,32.1,megawatts
+2023,LA,Louisiana,PETIC,Petroleum - IC,17.6,megawatts
+2023,LA,Louisiana,PETST,Petroleum - ST,827.6,megawatts
+2023,LA,Louisiana,SOL,Solar,344.5,megawatts
+2023,LA,Louisiana,SOLPV,Solar - PV,344.5,megawatts
+2023,LA,Louisiana,WOO,Wood,408.0,megawatts
+2023,MA,Massachusetts,ALL,All,1044.9,megawatts
+2023,MA,Massachusetts,BAT,Battery,18.9,megawatts
+2023,MA,Massachusetts,HYC,Hydroelectric,82.1,megawatts
+2023,MA,Massachusetts,NG,Natural Gas,355.5,megawatts
+2023,MA,Massachusetts,NGCC,Natural Gas - CC,181.1,megawatts
+2023,MA,Massachusetts,NGGT,Natural Gas - GT,151.2,megawatts
+2023,MA,Massachusetts,NGIC,Natural Gas - IC,23.2,megawatts
+2023,MA,Massachusetts,PET,Petroleum,496.5,megawatts
+2023,MA,Massachusetts,PETGT,Petroleum - GT,143.5,megawatts
+2023,MA,Massachusetts,PETIC,Petroleum - IC,47.9,megawatts
+2023,MA,Massachusetts,PETOTH,Petroleum - OTH,305.1,megawatts
+2023,MA,Massachusetts,SOL,Solar,65.9,megawatts
+2023,MA,Massachusetts,SOLPV,Solar - PV,65.9,megawatts
+2023,MA,Massachusetts,WND,Wind,26.0,megawatts
+2023,MA,Massachusetts,ALL,All,11804.6,megawatts
+2023,MA,Massachusetts,BAT,Battery,249.2,megawatts
+2023,MA,Massachusetts,HYC,Hydroelectric,185.1,megawatts
+2023,MA,Massachusetts,NG,Natural Gas,6133.9,megawatts
+2023,MA,Massachusetts,NGCC,Natural Gas - CC,5761.8,megawatts
+2023,MA,Massachusetts,NGGT,Natural Gas - GT,305.0,megawatts
+2023,MA,Massachusetts,NGIC,Natural Gas - IC,16.8,megawatts
+2023,MA,Massachusetts,NGOTH,Natural Gas - OTH,7.5,megawatts
+2023,MA,Massachusetts,NGST,Natural Gas - ST,42.8,megawatts
+2023,MA,Massachusetts,OBM,Other Biomass,258.2,megawatts
+2023,MA,Massachusetts,PET,Petroleum,1780.3,megawatts
+2023,MA,Massachusetts,PETGT,Petroleum - GT,596.3,megawatts
+2023,MA,Massachusetts,PETIC,Petroleum - IC,65.2,megawatts
+2023,MA,Massachusetts,PETST,Petroleum - ST,1118.8,megawatts
+2023,MA,Massachusetts,HPS,Pumped Storage,1834.0,megawatts
+2023,MA,Massachusetts,SOL,Solar,1273.2,megawatts
+2023,MA,Massachusetts,SOLPV,Solar - PV,1273.2,megawatts
+2023,MA,Massachusetts,WND,Wind,75.8,megawatts
+2023,MA,Massachusetts,WOO,Wood,14.9,megawatts
+2023,MA,Massachusetts,ALL,All,12849.5,megawatts
+2023,MA,Massachusetts,BAT,Battery,268.1,megawatts
+2023,MA,Massachusetts,HYC,Hydroelectric,267.2,megawatts
+2023,MA,Massachusetts,NG,Natural Gas,6489.4,megawatts
+2023,MA,Massachusetts,NGCC,Natural Gas - CC,5942.9,megawatts
+2023,MA,Massachusetts,NGGT,Natural Gas - GT,456.2,megawatts
+2023,MA,Massachusetts,NGIC,Natural Gas - IC,40.0,megawatts
+2023,MA,Massachusetts,NGOTH,Natural Gas - OTH,7.5,megawatts
+2023,MA,Massachusetts,NGST,Natural Gas - ST,42.8,megawatts
+2023,MA,Massachusetts,OBM,Other Biomass,258.2,megawatts
+2023,MA,Massachusetts,PET,Petroleum,2276.8,megawatts
+2023,MA,Massachusetts,PETGT,Petroleum - GT,739.8,megawatts
+2023,MA,Massachusetts,PETIC,Petroleum - IC,113.1,megawatts
+2023,MA,Massachusetts,PETOTH,Petroleum - OTH,305.1,megawatts
+2023,MA,Massachusetts,PETST,Petroleum - ST,1118.8,megawatts
+2023,MA,Massachusetts,HPS,Pumped Storage,1834.0,megawatts
+2023,MD,Maryland,WND,Wind,190.0,megawatts
+2023,MD,Maryland,WOO,Wood,2.6,megawatts
+2023,MD,Maryland,ALL,All,11924.1,megawatts
+2023,MD,Maryland,BAT,Battery,7.7,megawatts
+2023,MD,Maryland,COL,Coal,1453.0,megawatts
+2023,MD,Maryland,HYC,Hydroelectric,514.9,megawatts
+2023,MD,Maryland,NG,Natural Gas,5632.7,megawatts
+2023,MD,Maryland,NGCC,Natural Gas - CC,2745.8,megawatts
+2023,MD,Maryland,NGGT,Natural Gas - GT,1675.6,megawatts
+2023,MD,Maryland,NGIC,Natural Gas - IC,11.5,megawatts
+2023,MD,Maryland,NGST,Natural Gas - ST,1199.8,megawatts
+2023,MD,Maryland,NUC,Nuclear,1745.2,megawatts
+2023,MD,Maryland,OBM,Other Biomass,137.3,megawatts
+2023,MD,Maryland,PET,Petroleum,1656.3,megawatts
+2023,MD,Maryland,PETGT,Petroleum - GT,591.1,megawatts
+2023,MD,Maryland,PETIC,Petroleum - IC,84.2,megawatts
+2023,MD,Maryland,PETST,Petroleum - ST,981.0,megawatts
+2023,MD,Maryland,SOL,Solar,584.4,megawatts
+2023,MD,Maryland,SOLPV,Solar - PV,584.4,megawatts
+2023,VT,Vermont,PETGT,Petroleum - GT,118.8,megawatts
+2023,VT,Vermont,PETIC,Petroleum - IC,7.2,megawatts
+2023,VT,Vermont,SOL,Solar,146.2,megawatts
+2023,VT,Vermont,SOLPV,Solar - PV,146.2,megawatts
+2023,VT,Vermont,WND,Wind,150.2,megawatts
+2023,VT,Vermont,WOO,Wood,72.7,megawatts
+2023,WA,Washington,ALL,All,27009.7,megawatts
+2023,WA,Washington,BAT,Battery,6.0,megawatts
+2023,WA,Washington,HYC,Hydroelectric,21424.7,megawatts
+2023,WA,Washington,NG,Natural Gas,2409.4,megawatts
+2023,WA,Washington,NGCC,Natural Gas - CC,1785.6,megawatts
+2023,WA,Washington,NGGT,Natural Gas - GT,599.2,megawatts
+2023,WA,Washington,NGIC,Natural Gas - IC,24.6,megawatts
+2023,WA,Washington,NUC,Nuclear,1151.0,megawatts
+2023,WA,Washington,PET,Petroleum,2.5,megawatts
+2023,WA,Washington,PETIC,Petroleum - IC,2.5,megawatts
+2023,WA,Washington,HPS,Pumped Storage,314.0,megawatts
+2023,WA,Washington,SOL,Solar,4.1,megawatts
+2023,WA,Washington,SOLPV,Solar - PV,4.1,megawatts
+2023,WA,Washington,WND,Wind,1648.0,megawatts
+2023,WA,Washington,WOO,Wood,50.0,megawatts
+2023,WA,Washington,ALL,All,3874.2,megawatts
+2023,WA,Washington,COL,Coal,670.0,megawatts
+2023,WA,Washington,HYC,Hydroelectric,87.2,megawatts
+2023,WA,Washington,NG,Natural Gas,966.0,megawatts
+2023,WA,Washington,NGCC,Natural Gas - CC,841.0,megawatts
+2023,WA,Washington,NGGT,Natural Gas - GT,120.0,megawatts
+2023,WA,Washington,NGIC,Natural Gas - IC,2.0,megawatts
+2023,WA,Washington,NGST,Natural Gas - ST,3.0,megawatts
+2023,WA,Washington,OBM,Other Biomass,37.2,megawatts
+2023,WA,Washington,PET,Petroleum,14.7,megawatts
+2023,WA,Washington,PETIC,Petroleum - IC,14.7,megawatts
+2023,WA,Washington,SOL,Solar,184.2,megawatts
+2023,WA,Washington,SOLPV,Solar - PV,184.2,megawatts
+2023,WA,Washington,WND,Wind,1726.9,megawatts
+2023,WA,Washington,WOO,Wood,188.0,megawatts
+2023,WA,Washington,ALL,All,30883.9,megawatts
+2023,WA,Washington,BAT,Battery,6.0,megawatts
+2023,WA,Washington,COL,Coal,670.0,megawatts
+2023,WA,Washington,HYC,Hydroelectric,21511.9,megawatts
+2023,WA,Washington,NG,Natural Gas,3375.4,megawatts
+2023,WA,Washington,NGCC,Natural Gas - CC,2626.6,megawatts
+2023,WA,Washington,NGGT,Natural Gas - GT,719.2,megawatts
+2023,WA,Washington,NGIC,Natural Gas - IC,26.6,megawatts
+2023,WA,Washington,NGST,Natural Gas - ST,3.0,megawatts
+2023,WA,Washington,NUC,Nuclear,1151.0,megawatts
+2023,WA,Washington,OBM,Other Biomass,37.2,megawatts
+2023,WA,Washington,PET,Petroleum,17.2,megawatts
+2023,WA,Washington,PETIC,Petroleum - IC,17.2,megawatts
+2023,WA,Washington,HPS,Pumped Storage,314.0,megawatts
+2023,WA,Washington,SOL,Solar,188.3,megawatts
+2023,WA,Washington,SOLPV,Solar - PV,188.3,megawatts
+2023,WA,Washington,WND,Wind,3374.9,megawatts
+2023,WA,Washington,WOO,Wood,238.0,megawatts
+2023,WI,Wisconsin,ALL,All,15439.0,megawatts
+2023,WI,Wisconsin,BAT,Battery,5.4,megawatts
+2023,WI,Wisconsin,COL,Coal,5184.6,megawatts
+2023,WI,Wisconsin,HYC,Hydroelectric,368.2,megawatts
+2023,WI,Wisconsin,NG,Natural Gas,7105.1,megawatts
+2023,WI,Wisconsin,NGCC,Natural Gas - CC,3422.1,megawatts
+2023,WI,Wisconsin,NGGT,Natural Gas - GT,3151.1,megawatts
+2023,WI,Wisconsin,NGIC,Natural Gas - IC,150.5,megawatts
+2023,WI,Wisconsin,NGST,Natural Gas - ST,381.4,megawatts
+2023,WI,Wisconsin,PET,Petroleum,572.0,megawatts
+2023,WI,Wisconsin,PETGT,Petroleum - GT,359.5,megawatts
+2023,WI,Wisconsin,PETIC,Petroleum - IC,154.1,megawatts
+2023,WI,Wisconsin,PETST,Petroleum - ST,58.4,megawatts
+2023,MD,Maryland,WND,Wind,190.0,megawatts
+2023,MD,Maryland,WOO,Wood,2.6,megawatts
+2023,ME,Maine,ALL,All,1.2,megawatts
+2023,ME,Maine,HYC,Hydroelectric,1.2,megawatts
+2023,ME,Maine,ALL,All,5250.4,megawatts
+2023,ME,Maine,BAT,Battery,62.3,megawatts
+2023,ME,Maine,HYC,Hydroelectric,724.6,megawatts
+2023,ME,Maine,NG,Natural Gas,1597.7,megawatts
+2023,ME,Maine,NGCC,Natural Gas - CC,1285.7,megawatts
+2023,ME,Maine,NGGT,Natural Gas - GT,312.0,megawatts
+2023,ME,Maine,OT,Other,22.0,megawatts
+2023,ME,Maine,OBM,Other Biomass,38.6,megawatts
+2023,ME,Maine,PET,Petroleum,844.7,megawatts
+2023,ME,Maine,PETGT,Petroleum - GT,32.0,megawatts
+2023,ME,Maine,PETIC,Petroleum - IC,1.8,megawatts
+2023,ME,Maine,PETST,Petroleum - ST,810.9,megawatts
+2023,ME,Maine,SOL,Solar,481.0,megawatts
+2023,ME,Maine,SOLPV,Solar - PV,481.0,megawatts
+2023,ME,Maine,WND,Wind,1029.5,megawatts
+2023,ME,Maine,WOO,Wood,450.0,megawatts
+2023,ME,Maine,ALL,All,5251.6,megawatts
+2023,ME,Maine,BAT,Battery,62.3,megawatts
+2023,ME,Maine,HYC,Hydroelectric,725.8,megawatts
+2023,ME,Maine,NG,Natural Gas,1597.7,megawatts
+2023,ME,Maine,NGCC,Natural Gas - CC,1285.7,megawatts
+2023,ME,Maine,NGGT,Natural Gas - GT,312.0,megawatts
+2023,ME,Maine,OT,Other,22.0,megawatts
+2023,ME,Maine,OBM,Other Biomass,38.6,megawatts
+2023,ME,Maine,PET,Petroleum,844.7,megawatts
+2023,ME,Maine,PETGT,Petroleum - GT,32.0,megawatts
+2023,ME,Maine,PETIC,Petroleum - IC,1.8,megawatts
+2023,ME,Maine,PETST,Petroleum - ST,810.9,megawatts
+2023,ME,Maine,SOL,Solar,481.0,megawatts
+2023,ME,Maine,SOLPV,Solar - PV,481.0,megawatts
+2023,ME,Maine,WND,Wind,1029.5,megawatts
+2023,ME,Maine,WOO,Wood,450.0,megawatts
+2023,MI,Michigan,ALL,All,23788.3,megawatts
+2023,MI,Michigan,BAT,Battery,1.3,megawatts
+2023,MI,Michigan,COL,Coal,5736.1,megawatts
+2023,MI,Michigan,HYC,Hydroelectric,245.9,megawatts
+2023,MI,Michigan,NG,Natural Gas,9704.1,megawatts
+2023,MI,Michigan,NGCC,Natural Gas - CC,4200.4,megawatts
+2023,OK,Oklahoma,NGST,Natural Gas - ST,5822.8,megawatts
+2023,OK,Oklahoma,OBM,Other Biomass,18.4,megawatts
+2023,OK,Oklahoma,PET,Petroleum,53.9,megawatts
+2023,OK,Oklahoma,PETIC,Petroleum - IC,53.9,megawatts
+2023,OK,Oklahoma,HPS,Pumped Storage,258.0,megawatts
+2023,OK,Oklahoma,SOL,Solar,47.5,megawatts
+2023,OK,Oklahoma,SOLPV,Solar - PV,47.5,megawatts
+2023,OK,Oklahoma,WND,Wind,12245.2,megawatts
+2023,OK,Oklahoma,WOO,Wood,57.8,megawatts
+2023,OR,Oregon,ALL,All,11023.6,megawatts
+2023,OR,Oregon,BAT,Battery,5.0,megawatts
+2023,OR,Oregon,GEO,Geothermal,1.8,megawatts
+2023,OR,Oregon,HYC,Hydroelectric,8294.5,megawatts
+2023,OR,Oregon,NG,Natural Gas,2059.9,megawatts
+2023,NC,North Carolina,OBM,Other Biomass,74.1,megawatts
+2023,NC,North Carolina,PET,Petroleum,65.3,megawatts
+2023,NC,North Carolina,PETIC,Petroleum - IC,65.3,megawatts
+2023,NC,North Carolina,SOL,Solar,6006.5,megawatts
+2023,NC,North Carolina,SOLPV,Solar - PV,6006.5,megawatts
+2023,NC,North Carolina,WND,Wind,208.0,megawatts
+2023,NC,North Carolina,WOO,Wood,307.0,megawatts
+2023,NC,North Carolina,ALL,All,35863.5,megawatts
+2023,NC,North Carolina,BAT,Battery,58.3,megawatts
+2023,NC,North Carolina,COL,Coal,4552.0,megawatts
+2023,NC,North Carolina,HYC,Hydroelectric,2010.5,megawatts
+2023,NC,North Carolina,NG,Natural Gas,16275.2,megawatts
+2023,NC,North Carolina,NGCC,Natural Gas - CC,5579.0,megawatts
+2023,NC,North Carolina,NGGT,Natural Gas - GT,6030.5,megawatts
+2023,NC,North Carolina,NGST,Natural Gas - ST,4665.7,megawatts
+2023,NC,North Carolina,NUC,Nuclear,5149.6,megawatts
+2023,NC,North Carolina,OT,Other,54.0,megawatts
+2023,NC,North Carolina,OBM,Other Biomass,74.1,megawatts
+2023,NC,North Carolina,PET,Petroleum,491.0,megawatts
+2023,NC,North Carolina,PETGT,Petroleum - GT,176.0,megawatts
+2023,NC,North Carolina,PETIC,Petroleum - IC,160.4,megawatts
+2023,NC,North Carolina,PETOTH,Petroleum - OTH,154.6,megawatts
+2023,NC,North Carolina,HPS,Pumped Storage,86.0,megawatts
+2023,NC,North Carolina,SOL,Solar,6597.8,megawatts
+2023,NC,North Carolina,SOLPV,Solar - PV,6597.8,megawatts
+2023,NC,North Carolina,WND,Wind,208.0,megawatts
+2023,NC,North Carolina,WOO,Wood,307.0,megawatts
+2023,ND,North Dakota,ALL,All,6673.0,megawatts
+2023,ND,North Dakota,COL,Coal,3813.2,megawatts
+2023,ND,North Dakota,HYC,Hydroelectric,510.0,megawatts
+2023,ND,North Dakota,NG,Natural Gas,657.9,megawatts
+2023,ND,North Dakota,NGGT,Natural Gas - GT,454.0,megawatts
+2023,ND,North Dakota,NGIC,Natural Gas - IC,106.8,megawatts
+2023,ND,North Dakota,NGST,Natural Gas - ST,97.1,megawatts
+2023,ND,North Dakota,OT,Other,5.3,megawatts
+2023,ND,North Dakota,PET,Petroleum,54.6,megawatts
+2023,ND,North Dakota,PETGT,Petroleum - GT,40.6,megawatts
+2023,ND,North Dakota,PETIC,Petroleum - IC,14.0,megawatts
+2023,ND,North Dakota,WND,Wind,1632.0,megawatts
+2023,ND,North Dakota,ALL,All,2729.1,megawatts
+2023,ND,North Dakota,COL,Coal,19.3,megawatts
+2023,ND,North Dakota,OBM,Other Biomass,9.8,megawatts
+2023,ND,North Dakota,OOG,Other Gas,8.4,megawatts
+2023,ND,North Dakota,PET,Petroleum,3.5,megawatts
+2023,ND,North Dakota,PETIC,Petroleum - IC,3.5,megawatts
+2023,ND,North Dakota,WND,Wind,2688.1,megawatts
+2023,NV,Nevada,NGCC,Natural Gas - CC,5703.0,megawatts
+2023,NV,Nevada,NGGT,Natural Gas - GT,1185.6,megawatts
+2023,NV,Nevada,NGIC,Natural Gas - IC,113.3,megawatts
+2023,NV,Nevada,NGST,Natural Gas - ST,334.0,megawatts
+2023,NV,Nevada,OT,Other,6.5,megawatts
+2023,NV,Nevada,OBM,Other Biomass,9.8,megawatts
+2023,NV,Nevada,PET,Petroleum,6.0,megawatts
+2023,NV,Nevada,PETIC,Petroleum - IC,6.0,megawatts
+2023,NV,Nevada,SOL,Solar,4032.8,megawatts
+2023,NV,Nevada,SOLPV,Solar - PV,3854.3,megawatts
+2023,NV,Nevada,SOLTH,Solar - TH,178.5,megawatts
+2023,NV,Nevada,WND,Wind,150.0,megawatts
+2023,NY,New York,ALL,All,10923.0,megawatts
+2023,NY,New York,BAT,Battery,34.3,megawatts
+2023,NY,New York,HYC,Hydroelectric,3521.8,megawatts
+2023,NY,New York,NG,Natural Gas,4695.3,megawatts
+2023,NY,New York,NGCC,Natural Gas - CC,611.5,megawatts
+2023,NY,New York,NGGT,Natural Gas - GT,1336.8,megawatts
+2023,NY,New York,NGIC,Natural Gas - IC,28.8,megawatts
+2023,NY,New York,NGST,Natural Gas - ST,2718.2,megawatts
+2023,NY,New York,PET,Petroleum,1165.3,megawatts
+2023,NY,New York,PETGT,Petroleum - GT,1140.1,megawatts
+2023,NY,New York,PETIC,Petroleum - IC,25.2,megawatts
+2023,NY,New York,HPS,Pumped Storage,1405.1,megawatts
+2023,NY,New York,WND,Wind,101.2,megawatts
+2023,NY,New York,ALL,All,29306.8,megawatts
+2023,NY,New York,BAT,Battery,171.9,megawatts
+2023,NY,New York,HYC,Hydroelectric,1039.0,megawatts
+2023,NY,New York,NG,Natural Gas,17634.8,megawatts
+2023,NY,New York,NGCC,Natural Gas - CC,9296.7,megawatts
+2023,NY,New York,NGGT,Natural Gas - GT,1122.4,megawatts
+2023,NY,New York,NGIC,Natural Gas - IC,51.6,megawatts
+2023,NY,New York,NGOTH,Natural Gas - OTH,57.7,megawatts
+2023,NY,New York,NGST,Natural Gas - ST,7106.4,megawatts
+2023,NY,New York,NUC,Nuclear,3304.6,megawatts
+2023,NY,New York,OT,Other,20.0,megawatts
+2023,NY,New York,OBM,Other Biomass,377.3,megawatts
+2023,NY,New York,PET,Petroleum,2316.5,megawatts
+2023,NY,New York,PETGT,Petroleum - GT,419.0,megawatts
+2023,NY,New York,PETIC,Petroleum - IC,282.3,megawatts
+2023,NY,New York,PETST,Petroleum - ST,1615.2,megawatts
+2023,NY,New York,SOL,Solar,1719.6,megawatts
+2023,NY,New York,SOLPV,Solar - PV,1719.6,megawatts
+2023,NY,New York,WND,Wind,2645.1,megawatts
+2023,NY,New York,WOO,Wood,78.0,megawatts
+2023,NY,New York,ALL,All,40229.8,megawatts
+2023,NY,New York,BAT,Battery,206.2,megawatts
+2023,NY,New York,HYC,Hydroelectric,4560.8,megawatts
+2023,NY,New York,NG,Natural Gas,22330.1,megawatts
+2023,NY,New York,NGCC,Natural Gas - CC,9908.2,megawatts
+2023,NY,New York,NGGT,Natural Gas - GT,2459.2,megawatts
+2023,NY,New York,NGIC,Natural Gas - IC,80.4,megawatts
+2023,NY,New York,NGOTH,Natural Gas - OTH,57.7,megawatts
+2023,NY,New York,NGST,Natural Gas - ST,9824.6,megawatts
+2023,NY,New York,NUC,Nuclear,3304.6,megawatts
+2023,NY,New York,OT,Other,20.0,megawatts
+2023,NY,New York,OBM,Other Biomass,377.3,megawatts
+2023,NY,New York,PET,Petroleum,3481.8,megawatts
+2023,NY,New York,PETGT,Petroleum - GT,1559.1,megawatts
+2023,NY,New York,PETIC,Petroleum - IC,307.5,megawatts
+2023,NY,New York,PETST,Petroleum - ST,1615.2,megawatts
+2023,NY,New York,HPS,Pumped Storage,1405.1,megawatts
+2023,NY,New York,SOL,Solar,1719.6,megawatts
+2023,NY,New York,SOLPV,Solar - PV,1719.6,megawatts
+2023,NY,New York,WND,Wind,2746.3,megawatts
+2023,NY,New York,WOO,Wood,78.0,megawatts
+2023,OH,Ohio,ALL,All,4648.5,megawatts
+2023,OH,Ohio,BAT,Battery,4.0,megawatts
+2023,OH,Ohio,COL,Coal,1088.5,megawatts
+2023,OH,Ohio,HYC,Hydroelectric,81.9,megawatts
+2023,OH,Ohio,NG,Natural Gas,3225.2,megawatts
+2023,OH,Ohio,NGCC,Natural Gas - CC,1225.1,megawatts
+2023,ND,North Dakota,ALL,All,9402.1,megawatts
+2023,ND,North Dakota,COL,Coal,3832.5,megawatts
+2023,ND,North Dakota,HYC,Hydroelectric,510.0,megawatts
+2023,ND,North Dakota,NG,Natural Gas,657.9,megawatts
+2023,ND,North Dakota,NGGT,Natural Gas - GT,454.0,megawatts
+2023,ND,North Dakota,NGIC,Natural Gas - IC,106.8,megawatts
+2023,ND,North Dakota,NGST,Natural Gas - ST,97.1,megawatts
+2023,ND,North Dakota,OT,Other,5.3,megawatts
+2023,ND,North Dakota,OBM,Other Biomass,9.8,megawatts
+2023,ND,North Dakota,OOG,Other Gas,8.4,megawatts
+2023,ND,North Dakota,PET,Petroleum,58.1,megawatts
+2023,ND,North Dakota,PETGT,Petroleum - GT,40.6,megawatts
+2023,ND,North Dakota,PETIC,Petroleum - IC,17.5,megawatts
+2023,ND,North Dakota,WND,Wind,4320.1,megawatts
+2023,NE,Nebraska,ALL,All,7202.5,megawatts
+2023,NE,Nebraska,BAT,Battery,1.0,megawatts
+2023,NE,Nebraska,COL,Coal,3756.9,megawatts
+2023,NE,Nebraska,HYC,Hydroelectric,279.7,megawatts
+2023,NE,Nebraska,NG,Natural Gas,1958.4,megawatts
+2023,NE,Nebraska,NGCC,Natural Gas - CC,338.0,megawatts
+2023,NE,Nebraska,NGGT,Natural Gas - GT,1107.6,megawatts
+2023,NE,Nebraska,NGIC,Natural Gas - IC,135.6,megawatts
+2023,NE,Nebraska,NGST,Natural Gas - ST,377.2,megawatts
+2023,NE,Nebraska,NUC,Nuclear,768.5,megawatts
+2023,NE,Nebraska,OBM,Other Biomass,11.0,megawatts
+2023,NE,Nebraska,PET,Petroleum,363.6,megawatts
+2023,NE,Nebraska,PETGT,Petroleum - GT,249.2,megawatts
+2023,NE,Nebraska,PETIC,Petroleum - IC,114.4,megawatts
+2023,NE,Nebraska,SOL,Solar,2.6,megawatts
+2023,NE,Nebraska,SOLPV,Solar - PV,2.6,megawatts
+2023,NE,Nebraska,WND,Wind,60.8,megawatts
+2023,NE,Nebraska,ALL,All,3578.4,megawatts
+2023,NE,Nebraska,BAT,Battery,3.9,megawatts
+2023,NE,Nebraska,COL,Coal,68.9,megawatts
+2023,NE,Nebraska,NG,Natural Gas,5.6,megawatts
+2023,NE,Nebraska,NGST,Natural Gas - ST,5.6,megawatts
+2023,NE,Nebraska,OBM,Other Biomass,4.5,megawatts
+2023,NE,Nebraska,SOL,Solar,38.0,megawatts
+2023,NE,Nebraska,SOLPV,Solar - PV,38.0,megawatts
+2023,NE,Nebraska,WND,Wind,3457.5,megawatts
+2023,NE,Nebraska,ALL,All,10780.9,megawatts
+2023,NE,Nebraska,BAT,Battery,4.9,megawatts
+2023,NE,Nebraska,COL,Coal,3825.8,megawatts
+2023,NE,Nebraska,HYC,Hydroelectric,279.7,megawatts
+2023,NE,Nebraska,NG,Natural Gas,1964.0,megawatts
+2023,NE,Nebraska,NGCC,Natural Gas - CC,338.0,megawatts
+2023,NE,Nebraska,NGGT,Natural Gas - GT,1107.6,megawatts
+2023,NE,Nebraska,NGIC,Natural Gas - IC,135.6,megawatts
+2023,NE,Nebraska,NGST,Natural Gas - ST,382.8,megawatts
+2023,NE,Nebraska,NUC,Nuclear,768.5,megawatts
+2023,NE,Nebraska,OBM,Other Biomass,15.5,megawatts
+2023,NE,Nebraska,PET,Petroleum,363.6,megawatts
+2023,NE,Nebraska,PETGT,Petroleum - GT,249.2,megawatts
+2023,NE,Nebraska,PETIC,Petroleum - IC,114.4,megawatts
+2023,NE,Nebraska,SOL,Solar,40.6,megawatts
+2023,NE,Nebraska,SOLPV,Solar - PV,40.6,megawatts
+2023,NE,Nebraska,WND,Wind,3518.3,megawatts
+2023,NH,New Hampshire,ALL,All,5.1,megawatts
+2023,NH,New Hampshire,HYC,Hydroelectric,5.1,megawatts
+2023,NH,New Hampshire,ALL,All,4461.6,megawatts
+2023,OH,Ohio,NGGT,Natural Gas - GT,1949.7,megawatts
+2023,OH,Ohio,NGIC,Natural Gas - IC,27.4,megawatts
+2023,OH,Ohio,NGST,Natural Gas - ST,23.0,megawatts
+2023,OH,Ohio,OBM,Other Biomass,8.4,megawatts
+2023,OH,Ohio,PET,Petroleum,228.0,megawatts
+2023,OH,Ohio,PETGT,Petroleum - GT,64.5,megawatts
+2023,OH,Ohio,PETIC,Petroleum - IC,163.5,megawatts
+2023,OH,Ohio,SOL,Solar,5.3,megawatts
+2023,OH,Ohio,SOLPV,Solar - PV,5.3,megawatts
+2023,OH,Ohio,WND,Wind,7.2,megawatts
+2023,OH,Ohio,ALL,All,24455.2,megawatts
+2023,OH,Ohio,BAT,Battery,30.8,megawatts
+2023,OH,Ohio,COL,Coal,5519.0,megawatts
+2023,OH,Ohio,HYC,Hydroelectric,20.0,megawatts
+2023,OH,Ohio,NG,Natural Gas,13152.5,megawatts
+2023,OH,Ohio,NGCC,Natural Gas - CC,9329.1,megawatts
+2023,OH,Ohio,NGGT,Natural Gas - GT,3771.6,megawatts
+2023,OH,Ohio,NGIC,Natural Gas - IC,10.0,megawatts
+2023,OH,Ohio,NGST,Natural Gas - ST,41.8,megawatts
+2023,OH,Ohio,NUC,Nuclear,2134.0,megawatts
+2023,OH,Ohio,OBM,Other Biomass,28.9,megawatts
+2023,OH,Ohio,OOG,Other Gas,211.4,megawatts
+2023,OH,Ohio,PET,Petroleum,420.5,megawatts
+2023,OH,Ohio,PETGT,Petroleum - GT,225.2,megawatts
+2023,OH,Ohio,PETIC,Petroleum - IC,49.8,megawatts
+2023,OH,Ohio,PETOTH,Petroleum - OTH,6.0,megawatts
+2023,OH,Ohio,PETST,Petroleum - ST,139.5,megawatts
+2023,OH,Ohio,SOL,Solar,1803.0,megawatts
+2023,OH,Ohio,SOLPV,Solar - PV,1803.0,megawatts
+2023,OH,Ohio,WND,Wind,1094.6,megawatts
+2023,OH,Ohio,WOO,Wood,40.5,megawatts
+2023,OH,Ohio,ALL,All,29103.7,megawatts
+2023,OH,Ohio,BAT,Battery,34.8,megawatts
+2023,OH,Ohio,COL,Coal,6607.5,megawatts
+2023,OH,Ohio,HYC,Hydroelectric,101.9,megawatts
+2023,OH,Ohio,NG,Natural Gas,16377.7,megawatts
+2023,OH,Ohio,NGCC,Natural Gas - CC,10554.2,megawatts
+2023,OH,Ohio,NGGT,Natural Gas - GT,5721.3,megawatts
+2023,OH,Ohio,NGIC,Natural Gas - IC,37.4,megawatts
+2023,OH,Ohio,NGST,Natural Gas - ST,64.8,megawatts
+2023,OH,Ohio,NUC,Nuclear,2134.0,megawatts
+2023,OH,Ohio,OBM,Other Biomass,37.3,megawatts
+2023,OH,Ohio,OOG,Other Gas,211.4,megawatts
+2023,OH,Ohio,PET,Petroleum,648.5,megawatts
+2023,OH,Ohio,PETGT,Petroleum - GT,289.7,megawatts
+2023,OH,Ohio,PETIC,Petroleum - IC,213.3,megawatts
+2023,OH,Ohio,PETOTH,Petroleum - OTH,6.0,megawatts
+2023,OH,Ohio,PETST,Petroleum - ST,139.5,megawatts
+2023,OH,Ohio,SOL,Solar,1808.3,megawatts
+2023,OH,Ohio,SOLPV,Solar - PV,1808.3,megawatts
+2023,OH,Ohio,WND,Wind,1101.8,megawatts
+2023,OH,Ohio,WOO,Wood,40.5,megawatts
+2023,OK,Oklahoma,ALL,All,18447.7,megawatts
+2023,OK,Oklahoma,COL,Coal,3272.5,megawatts
+2023,OK,Oklahoma,HYC,Hydroelectric,840.6,megawatts
+2023,OK,Oklahoma,NG,Natural Gas,11698.7,megawatts
+2023,OK,Oklahoma,NGCC,Natural Gas - CC,4228.6,megawatts
+2023,OK,Oklahoma,NGGT,Natural Gas - GT,1649.2,megawatts
+2023,OK,Oklahoma,NGIC,Natural Gas - IC,82.4,megawatts
+2023,OK,Oklahoma,NGST,Natural Gas - ST,5738.5,megawatts
+2023,OK,Oklahoma,PET,Petroleum,44.6,megawatts
+2023,OK,Oklahoma,PETIC,Petroleum - IC,44.6,megawatts
+2023,OK,Oklahoma,HPS,Pumped Storage,258.0,megawatts
+2023,OK,Oklahoma,SOL,Solar,45.5,megawatts
+2023,OK,Oklahoma,SOLPV,Solar - PV,45.5,megawatts
+2023,OK,Oklahoma,WND,Wind,2287.8,megawatts
+2023,OK,Oklahoma,ALL,All,13242.1,megawatts
+2023,OK,Oklahoma,BAT,Battery,10.0,megawatts
+2023,OK,Oklahoma,NG,Natural Gas,3187.2,megawatts
+2023,OK,Oklahoma,NGCC,Natural Gas - CC,3099.0,megawatts
+2023,OK,Oklahoma,NGIC,Natural Gas - IC,3.9,megawatts
+2023,OK,Oklahoma,NGST,Natural Gas - ST,84.3,megawatts
+2023,OK,Oklahoma,OBM,Other Biomass,18.4,megawatts
+2023,OK,Oklahoma,PET,Petroleum,9.3,megawatts
+2023,OK,Oklahoma,PETIC,Petroleum - IC,9.3,megawatts
+2023,OK,Oklahoma,SOL,Solar,2.0,megawatts
+2023,OK,Oklahoma,SOLPV,Solar - PV,2.0,megawatts
+2023,OK,Oklahoma,WND,Wind,9957.4,megawatts
+2023,OK,Oklahoma,WOO,Wood,57.8,megawatts
+2023,OK,Oklahoma,ALL,All,31689.8,megawatts
+2023,OK,Oklahoma,BAT,Battery,10.0,megawatts
+2023,OK,Oklahoma,COL,Coal,3272.5,megawatts
+2023,OK,Oklahoma,HYC,Hydroelectric,840.6,megawatts
+2023,OK,Oklahoma,NG,Natural Gas,14885.9,megawatts
+2023,OK,Oklahoma,NGCC,Natural Gas - CC,7327.6,megawatts
+2023,OK,Oklahoma,NGGT,Natural Gas - GT,1649.2,megawatts
+2023,OK,Oklahoma,NGIC,Natural Gas - IC,86.3,megawatts
+2023,MI,Michigan,NGGT,Natural Gas - GT,3154.0,megawatts
+2023,MI,Michigan,NGIC,Natural Gas - IC,322.4,megawatts
+2023,MI,Michigan,NGST,Natural Gas - ST,2027.3,megawatts
+2023,MI,Michigan,NUC,Nuclear,3318.0,megawatts
+2023,MI,Michigan,PET,Petroleum,413.4,megawatts
+2023,MI,Michigan,PETGT,Petroleum - GT,198.3,megawatts
+2023,MI,Michigan,PETIC,Petroleum - IC,215.1,megawatts
+2023,MI,Michigan,HPS,Pumped Storage,2185.6,megawatts
+2023,MI,Michigan,SOL,Solar,61.8,megawatts
+2023,MI,Michigan,SOLPV,Solar - PV,61.8,megawatts
+2023,MI,Michigan,WND,Wind,2122.1,megawatts
+2023,MI,Michigan,ALL,All,7331.6,megawatts
+2023,MI,Michigan,COL,Coal,65.8,megawatts
+2023,MI,Michigan,HYC,Hydroelectric,17.9,megawatts
+2023,MI,Michigan,NG,Natural Gas,4071.0,megawatts
+2023,MI,Michigan,NGCC,Natural Gas - CC,3491.2,megawatts
+2023,MI,Michigan,NGGT,Natural Gas - GT,416.0,megawatts
+2023,MI,Michigan,NGIC,Natural Gas - IC,37.2,megawatts
+2023,MI,Michigan,NGST,Natural Gas - ST,126.6,megawatts
+2023,MI,Michigan,OT,Other,3.8,megawatts
+2023,MI,Michigan,OBM,Other Biomass,167.8,megawatts
+2023,MI,Michigan,OOG,Other Gas,250.0,megawatts
+2023,MI,Michigan,PET,Petroleum,66.3,megawatts
+2023,MI,Michigan,PETIC,Petroleum - IC,19.1,megawatts
+2023,MI,Michigan,PETST,Petroleum - ST,47.2,megawatts
+2023,MI,Michigan,SOL,Solar,913.2,megawatts
+2023,MI,Michigan,SOLPV,Solar - PV,913.2,megawatts
+2023,MI,Michigan,WND,Wind,1453.2,megawatts
+2023,MI,Michigan,WOO,Wood,322.6,megawatts
+2023,MI,Michigan,ALL,All,31119.9,megawatts
+2023,MI,Michigan,BAT,Battery,1.3,megawatts
+2023,MI,Michigan,COL,Coal,5801.9,megawatts
+2023,MI,Michigan,HYC,Hydroelectric,263.8,megawatts
+2023,MI,Michigan,NG,Natural Gas,13775.1,megawatts
+2023,MI,Michigan,NGCC,Natural Gas - CC,7691.6,megawatts
+2023,MI,Michigan,NGGT,Natural Gas - GT,3570.0,megawatts
+2023,MI,Michigan,NGIC,Natural Gas - IC,359.6,megawatts
+2023,MI,Michigan,NGST,Natural Gas - ST,2153.9,megawatts
+2023,MI,Michigan,NUC,Nuclear,3318.0,megawatts
+2023,MI,Michigan,OT,Other,3.8,megawatts
+2023,MI,Michigan,OBM,Other Biomass,167.8,megawatts
+2023,MI,Michigan,OOG,Other Gas,250.0,megawatts
+2023,MI,Michigan,PET,Petroleum,479.7,megawatts
+2023,MI,Michigan,PETGT,Petroleum - GT,198.3,megawatts
+2023,MI,Michigan,PETIC,Petroleum - IC,234.2,megawatts
+2023,MI,Michigan,PETST,Petroleum - ST,47.2,megawatts
+2023,MI,Michigan,HPS,Pumped Storage,2185.6,megawatts
+2023,MI,Michigan,SOL,Solar,975.0,megawatts
+2023,MI,Michigan,SOLPV,Solar - PV,975.0,megawatts
+2023,MI,Michigan,WND,Wind,3575.3,megawatts
+2023,MI,Michigan,WOO,Wood,322.6,megawatts
+2023,MN,Minnesota,ALL,All,11609.8,megawatts
+2023,MN,Minnesota,COL,Coal,3004.0,megawatts
+2023,MN,Minnesota,HYC,Hydroelectric,138.3,megawatts
+2023,MN,Minnesota,NG,Natural Gas,4190.6,megawatts
+2023,MN,Minnesota,NGCC,Natural Gas - CC,1578.0,megawatts
+2023,MN,Minnesota,NGGT,Natural Gas - GT,2206.5,megawatts
+2023,MN,Minnesota,NGIC,Natural Gas - IC,230.8,megawatts
+2023,MN,Minnesota,NGST,Natural Gas - ST,175.3,megawatts
+2023,MN,Minnesota,NUC,Nuclear,1657.0,megawatts
+2023,MN,Minnesota,OBM,Other Biomass,37.5,megawatts
+2023,MN,Minnesota,PET,Petroleum,704.9,megawatts
+2023,MN,Minnesota,PETGT,Petroleum - GT,342.7,megawatts
+2023,MN,Minnesota,PETIC,Petroleum - IC,362.2,megawatts
+2023,MN,Minnesota,SOL,Solar,85.4,megawatts
+2023,MN,Minnesota,SOLPV,Solar - PV,85.4,megawatts
+2023,MN,Minnesota,WND,Wind,1792.1,megawatts
+2023,MN,Minnesota,ALL,All,6231.8,megawatts
+2023,MN,Minnesota,BAT,Battery,16.0,megawatts
+2023,MN,Minnesota,COL,Coal,137.7,megawatts
+2023,MN,Minnesota,HYC,Hydroelectric,73.7,megawatts
+2023,MN,Minnesota,NG,Natural Gas,1309.2,megawatts
+2023,MN,Minnesota,NGCC,Natural Gas - CC,954.9,megawatts
+2023,MN,Minnesota,NGGT,Natural Gas - GT,338.5,megawatts
+2023,MN,Minnesota,NGST,Natural Gas - ST,15.8,megawatts
+2023,MN,Minnesota,OT,Other,6.1,megawatts
+2023,MN,Minnesota,OBM,Other Biomass,73.1,megawatts
+2023,MN,Minnesota,PET,Petroleum,67.4,megawatts
+2023,MN,Minnesota,PETIC,Petroleum - IC,67.4,megawatts
+2023,MN,Minnesota,SOL,Solar,1206.0,megawatts
+2023,MN,Minnesota,SOLPV,Solar - PV,1206.0,megawatts
+2023,MN,Minnesota,WND,Wind,3136.6,megawatts
+2023,MN,Minnesota,WOO,Wood,206.0,megawatts
+2023,MN,Minnesota,ALL,All,17841.6,megawatts
+2023,MN,Minnesota,BAT,Battery,16.0,megawatts
+2023,MN,Minnesota,COL,Coal,3141.7,megawatts
+2023,MN,Minnesota,HYC,Hydroelectric,212.0,megawatts
+2023,MN,Minnesota,NG,Natural Gas,5499.8,megawatts
+2023,MN,Minnesota,NGCC,Natural Gas - CC,2532.9,megawatts
+2023,MN,Minnesota,NGGT,Natural Gas - GT,2545.0,megawatts
+2023,MN,Minnesota,NGIC,Natural Gas - IC,230.8,megawatts
+2023,MN,Minnesota,NGST,Natural Gas - ST,191.1,megawatts
+2023,MN,Minnesota,NUC,Nuclear,1657.0,megawatts
+2023,MN,Minnesota,OT,Other,6.1,megawatts
+2023,MN,Minnesota,OBM,Other Biomass,110.6,megawatts
+2023,MN,Minnesota,PET,Petroleum,772.3,megawatts
+2023,MN,Minnesota,PETGT,Petroleum - GT,342.7,megawatts
+2023,MN,Minnesota,PETIC,Petroleum - IC,429.6,megawatts
+2023,MN,Minnesota,SOL,Solar,1291.4,megawatts
+2023,MN,Minnesota,SOLPV,Solar - PV,1291.4,megawatts
+2023,MN,Minnesota,WND,Wind,4928.7,megawatts
+2023,MN,Minnesota,WOO,Wood,206.0,megawatts
+2023,MO,Missouri,ALL,All,18822.3,megawatts
+2023,MO,Missouri,BAT,Battery,1.0,megawatts
+2023,MO,Missouri,COL,Coal,9714.2,megawatts
+2023,MO,Missouri,HYC,Hydroelectric,548.5,megawatts
+2023,MO,Missouri,NG,Natural Gas,4662.2,megawatts
+2023,MO,Missouri,NGCC,Natural Gas - CC,1206.8,megawatts
+2023,MO,Missouri,NGGT,Natural Gas - GT,3142.7,megawatts
+2023,MO,Missouri,NGIC,Natural Gas - IC,134.5,megawatts
+2023,MO,Missouri,NGST,Natural Gas - ST,178.2,megawatts
+2023,MO,Missouri,NUC,Nuclear,1190.0,megawatts
+2023,MO,Missouri,OBM,Other Biomass,7.5,megawatts
+2023,MO,Missouri,PET,Petroleum,1063.6,megawatts
+2023,MO,Missouri,PETGT,Petroleum - GT,860.5,megawatts
+2023,MO,Missouri,PETIC,Petroleum - IC,203.1,megawatts
+2023,MO,Missouri,HPS,Pumped Storage,657.0,megawatts
+2023,MO,Missouri,SOL,Solar,36.2,megawatts
+2023,MO,Missouri,SOLPV,Solar - PV,36.2,megawatts
+2023,MO,Missouri,WND,Wind,942.1,megawatts
+2023,MO,Missouri,ALL,All,2350.0,megawatts
+2023,MO,Missouri,NG,Natural Gas,823.9,megawatts
+2023,MO,Missouri,NGCC,Natural Gas - CC,685.7,megawatts
+2023,MO,Missouri,NGGT,Natural Gas - GT,58.1,megawatts
+2023,MO,Missouri,NGIC,Natural Gas - IC,1.2,megawatts
+2023,MO,Missouri,NGST,Natural Gas - ST,78.9,megawatts
+2023,MO,Missouri,OBM,Other Biomass,6.5,megawatts
+2023,MO,Missouri,PET,Petroleum,22.2,megawatts
+2023,MO,Missouri,PETIC,Petroleum - IC,22.2,megawatts
+2023,MO,Missouri,SOL,Solar,64.6,megawatts
+2023,MO,Missouri,SOLPV,Solar - PV,64.6,megawatts
+2023,MO,Missouri,WND,Wind,1432.8,megawatts
+2023,MO,Missouri,ALL,All,21172.3,megawatts
+2023,MO,Missouri,BAT,Battery,1.0,megawatts
+2023,MO,Missouri,COL,Coal,9714.2,megawatts
+2023,MO,Missouri,HYC,Hydroelectric,548.5,megawatts
+2023,MO,Missouri,NG,Natural Gas,5486.1,megawatts
+2023,MO,Missouri,NGCC,Natural Gas - CC,1892.5,megawatts
+2023,MO,Missouri,NGGT,Natural Gas - GT,3200.8,megawatts
+2023,MO,Missouri,NGIC,Natural Gas - IC,135.7,megawatts
+2023,MO,Missouri,NGST,Natural Gas - ST,257.1,megawatts
+2023,MO,Missouri,NUC,Nuclear,1190.0,megawatts
+2023,MO,Missouri,OBM,Other Biomass,14.0,megawatts
+2023,MO,Missouri,PET,Petroleum,1085.8,megawatts
+2023,MO,Missouri,PETGT,Petroleum - GT,860.5,megawatts
+2023,MO,Missouri,PETIC,Petroleum - IC,225.3,megawatts
+2023,MO,Missouri,HPS,Pumped Storage,657.0,megawatts
+2023,MO,Missouri,SOL,Solar,100.8,megawatts
+2023,MO,Missouri,SOLPV,Solar - PV,100.8,megawatts
+2023,MO,Missouri,WND,Wind,2374.9,megawatts
+2023,MS,Mississippi,ALL,All,13730.4,megawatts
+2023,MS,Mississippi,BAT,Battery,1.5,megawatts
+2023,MS,Mississippi,COL,Coal,1004.0,megawatts
+2023,MS,Mississippi,NG,Natural Gas,11231.4,megawatts
+2023,MS,Mississippi,NGCC,Natural Gas - CC,8384.5,megawatts
+2023,MS,Mississippi,NGGT,Natural Gas - GT,1334.6,megawatts
+2023,MS,Mississippi,NGIC,Natural Gas - IC,25.8,megawatts
+2023,MS,Mississippi,NGST,Natural Gas - ST,1486.5,megawatts
+2023,MS,Mississippi,NUC,Nuclear,1383.0,megawatts
+2023,MS,Mississippi,PET,Petroleum,9.0,megawatts
+2023,US,United States,HYC,Hydroelectric,73467.1,megawatts
+2023,US,United States,NG,Natural Gas,270951.7,megawatts
+2023,US,United States,NGCC,Natural Gas - CC,141096.6,megawatts
+2023,US,United States,NGGT,Natural Gas - GT,79059.3,megawatts
+2023,US,United States,NGIC,Natural Gas - IC,4430.7,megawatts
+2023,US,United States,NGOTH,Natural Gas - OTH,124.8,megawatts
+2023,US,United States,NGST,Natural Gas - ST,46240.3,megawatts
+2023,US,United States,NUC,Nuclear,54917.4,megawatts
+2023,US,United States,OT,Other,99.0,megawatts
+2023,US,United States,OBM,Other Biomass,235.6,megawatts
+2023,US,United States,OOG,Other Gas,12.0,megawatts
+2023,US,United States,PET,Petroleum,15291.5,megawatts
+2023,US,United States,PETGT,Petroleum - GT,8605.5,megawatts
+2023,US,United States,PETIC,Petroleum - IC,3867.3,megawatts
+2023,US,United States,PETOTH,Petroleum - OTH,669.5,megawatts
+2023,US,United States,PETST,Petroleum - ST,2149.2,megawatts
+2023,US,United States,HPS,Pumped Storage,19377.1,megawatts
+2023,US,United States,SOL,Solar,13691.6,megawatts
+2023,US,United States,SOLPV,Solar - PV,13691.6,megawatts
+2023,US,United States,WND,Wind,26855.3,megawatts
+2023,US,United States,WOO,Wood,628.6,megawatts
+2023,US,United States,ALL,All,570893.1,megawatts
+2023,US,United States,BAT,Battery,14176.3,megawatts
+2023,US,United States,COL,Coal,39283.7,megawatts
+2023,US,United States,GEO,Geothermal,2537.3,megawatts
+2023,US,United States,HYC,Hydroelectric,6518.2,megawatts
+2023,US,United States,NG,Natural Gas,236584.1,megawatts
+2023,US,United States,NGCC,Natural Gas - CC,153173.4,megawatts
+2023,US,United States,NGGT,Natural Gas - GT,53010.0,megawatts
+2023,US,United States,NGIC,Natural Gas - IC,1455.6,megawatts
+2023,US,United States,NGOTH,Natural Gas - OTH,330.8,megawatts
+2023,US,United States,NGST,Natural Gas - ST,28614.3,megawatts
+2023,US,United States,NUC,Nuclear,40794.8,megawatts
+2023,US,United States,OT,Other,1357.0,megawatts
+2023,US,United States,OBM,Other Biomass,3897.6,megawatts
+2023,US,United States,OOG,Other Gas,1854.8,megawatts
+2023,US,United States,PET,Petroleum,14149.0,megawatts
+2023,US,United States,PETGT,Petroleum - GT,5709.6,megawatts
+2023,US,United States,PETIC,Petroleum - IC,1547.0,megawatts
+2023,US,United States,PETOTH,Petroleum - OTH,298.4,megawatts
+2023,US,United States,PETST,Petroleum - ST,6594.0,megawatts
+2023,US,United States,HPS,Pumped Storage,3770.3,megawatts
+2023,US,United States,SOL,Solar,78316.1,megawatts
+2023,US,United States,SOLPV,Solar - PV,76836.1,megawatts
+2023,US,United States,SOLTH,Solar - TH,1480.0,megawatts
+2023,US,United States,WND,Wind,120589.4,megawatts
+2023,US,United States,WOO,Wood,7064.5,megawatts
+2023,US,United States,ALL,All,1187555.1,megawatts
+2023,US,United States,BAT,Battery,15994.9,megawatts
+2023,US,United States,COL,Coal,178441.7,megawatts
+2023,US,United States,GEO,Geothermal,2695.8,megawatts
+2023,US,United States,HYC,Hydroelectric,79985.3,megawatts
+2023,US,United States,NG,Natural Gas,507535.8,megawatts
+2023,US,United States,NGCC,Natural Gas - CC,294270.0,megawatts
+2023,US,United States,NGGT,Natural Gas - GT,132069.3,megawatts
+2023,US,United States,NGIC,Natural Gas - IC,5886.3,megawatts
+2023,US,United States,NGOTH,Natural Gas - OTH,455.6,megawatts
+2023,US,United States,NGST,Natural Gas - ST,74854.6,megawatts
+2023,US,United States,NUC,Nuclear,95712.2,megawatts
+2023,US,United States,OT,Other,1456.0,megawatts
+2023,US,United States,OBM,Other Biomass,4133.2,megawatts
+2023,US,United States,OOG,Other Gas,1866.8,megawatts
+2023,US,United States,PET,Petroleum,29440.5,megawatts
+2023,US,United States,PETGT,Petroleum - GT,14315.1,megawatts
+2023,US,United States,PETIC,Petroleum - IC,5414.3,megawatts
+2023,US,United States,PETOTH,Petroleum - OTH,967.9,megawatts
+2023,US,United States,PETST,Petroleum - ST,8743.2,megawatts
+2023,US,United States,HPS,Pumped Storage,23147.4,megawatts
+2023,US,United States,SOL,Solar,92007.7,megawatts
+2023,US,United States,SOLPV,Solar - PV,90527.7,megawatts
+2023,US,United States,SOLTH,Solar - TH,1480.0,megawatts
+2023,US,United States,WND,Wind,147444.7,megawatts
+2023,US,United States,WOO,Wood,7693.1,megawatts
+2023,UT,Utah,ALL,All,7460.2,megawatts
+2023,UT,Utah,COL,Coal,4530.0,megawatts
+2023,UT,Utah,GEO,Geothermal,31.7,megawatts
+2023,UT,Utah,HYC,Hydroelectric,244.4,megawatts
+2023,UT,Utah,NG,Natural Gas,2601.4,megawatts
+2023,UT,Utah,NGCC,Natural Gas - CC,1830.0,megawatts
+2023,UT,Utah,NGGT,Natural Gas - GT,448.7,megawatts
+2023,UT,Utah,NGIC,Natural Gas - IC,85.2,megawatts
+2023,UT,Utah,NGST,Natural Gas - ST,237.5,megawatts
+2023,UT,Utah,OT,Other,8.4,megawatts
+2023,UT,Utah,PET,Petroleum,27.8,megawatts
+2023,UT,Utah,PETIC,Petroleum - IC,27.8,megawatts
+2023,UT,Utah,SOL,Solar,16.5,megawatts
+2023,UT,Utah,SOLPV,Solar - PV,16.5,megawatts
+2023,UT,Utah,ALL,All,2249.6,megawatts
+2023,UT,Utah,BAT,Battery,1.0,megawatts
+2023,UT,Utah,COL,Coal,51.0,megawatts
+2023,UT,Utah,GEO,Geothermal,39.0,megawatts
+2023,UT,Utah,HYC,Hydroelectric,15.3,megawatts
+2023,UT,Utah,NG,Natural Gas,91.4,megawatts
+2023,UT,Utah,NGGT,Natural Gas - GT,85.9,megawatts
+2023,UT,Utah,NGIC,Natural Gas - IC,5.5,megawatts
+2023,UT,Utah,OT,Other,31.8,megawatts
+2023,UT,Utah,OBM,Other Biomass,16.0,megawatts
+2023,UT,Utah,SOL,Solar,1614.4,megawatts
+2023,UT,Utah,SOLPV,Solar - PV,1614.3,megawatts
+2023,UT,Utah,SOLTH,Solar - TH,0.1,megawatts
+2023,UT,Utah,WND,Wind,389.7,megawatts
+2023,UT,Utah,ALL,All,9709.8,megawatts
+2023,UT,Utah,BAT,Battery,1.0,megawatts
+2023,UT,Utah,COL,Coal,4581.0,megawatts
+2023,UT,Utah,GEO,Geothermal,70.7,megawatts
+2023,UT,Utah,HYC,Hydroelectric,259.7,megawatts
+2023,UT,Utah,NG,Natural Gas,2692.8,megawatts
+2023,UT,Utah,NGCC,Natural Gas - CC,1830.0,megawatts
+2023,UT,Utah,NGGT,Natural Gas - GT,534.6,megawatts
+2023,UT,Utah,NGIC,Natural Gas - IC,90.7,megawatts
+2023,UT,Utah,NGST,Natural Gas - ST,237.5,megawatts
+2023,UT,Utah,OT,Other,40.2,megawatts
+2023,UT,Utah,OBM,Other Biomass,16.0,megawatts
+2023,UT,Utah,PET,Petroleum,27.8,megawatts
+2023,UT,Utah,PETIC,Petroleum - IC,27.8,megawatts
+2023,UT,Utah,SOL,Solar,1630.9,megawatts
+2023,UT,Utah,SOLPV,Solar - PV,1630.8,megawatts
+2023,UT,Utah,SOLTH,Solar - TH,0.1,megawatts
+2023,UT,Utah,WND,Wind,389.7,megawatts
+2023,VA,Virginia,ALL,All,21020.3,megawatts
+2023,VA,Virginia,BAT,Battery,60.0,megawatts
+2023,VA,Virginia,COL,Coal,1487.1,megawatts
+2023,VA,Virginia,HYC,Hydroelectric,821.6,megawatts
+2023,VA,Virginia,NG,Natural Gas,9955.3,megawatts
+2023,VA,Virginia,NGCC,Natural Gas - CC,6128.4,megawatts
+2023,VA,Virginia,NGGT,Natural Gas - GT,3365.9,megawatts
+2023,VA,Virginia,NGIC,Natural Gas - IC,1.0,megawatts
+2023,VA,Virginia,NGST,Natural Gas - ST,460.0,megawatts
+2023,VA,Virginia,NUC,Nuclear,3568.0,megawatts
+2023,VA,Virginia,PET,Petroleum,364.8,megawatts
+2023,VA,Virginia,PETGT,Petroleum - GT,260.4,megawatts
+2023,VA,Virginia,PETIC,Petroleum - IC,104.4,megawatts
+2023,VA,Virginia,HPS,Pumped Storage,3253.1,megawatts
+2023,VA,Virginia,SOL,Solar,1345.4,megawatts
+2023,VA,Virginia,SOLPV,Solar - PV,1345.4,megawatts
+2023,VA,Virginia,WND,Wind,12.0,megawatts
+2023,VA,Virginia,WOO,Wood,153.0,megawatts
+2023,VA,Virginia,ALL,All,7197.9,megawatts
+2023,VA,Virginia,BAT,Battery,10.5,megawatts
+2023,VA,Virginia,COL,Coal,43.0,megawatts
+2023,VA,Virginia,HYC,Hydroelectric,45.0,megawatts
+2023,VA,Virginia,NG,Natural Gas,3771.2,megawatts
+2023,VA,Virginia,NGCC,Natural Gas - CC,2770.4,megawatts
+2023,VA,Virginia,NGGT,Natural Gas - GT,880.0,megawatts
+2023,VA,Virginia,NGST,Natural Gas - ST,120.8,megawatts
+2023,VA,Virginia,OBM,Other Biomass,298.9,megawatts
+2023,VA,Virginia,PET,Petroleum,372.4,megawatts
+2023,VA,Virginia,PETGT,Petroleum - GT,343.8,megawatts
+2023,VA,Virginia,PETIC,Petroleum - IC,28.6,megawatts
+2023,VA,Virginia,SOL,Solar,2313.2,megawatts
+2023,VA,Virginia,SOLPV,Solar - PV,2313.2,megawatts
+2023,VA,Virginia,WOO,Wood,343.7,megawatts
+2023,VA,Virginia,ALL,All,28218.2,megawatts
+2023,VA,Virginia,BAT,Battery,70.5,megawatts
+2023,VA,Virginia,COL,Coal,1530.1,megawatts
+2023,VA,Virginia,HYC,Hydroelectric,866.6,megawatts
+2023,VA,Virginia,NG,Natural Gas,13726.5,megawatts
+2023,VA,Virginia,NGCC,Natural Gas - CC,8898.8,megawatts
+2023,VA,Virginia,NGGT,Natural Gas - GT,4245.9,megawatts
+2023,VA,Virginia,NGIC,Natural Gas - IC,1.0,megawatts
+2023,VA,Virginia,NGST,Natural Gas - ST,580.8,megawatts
+2023,VA,Virginia,NUC,Nuclear,3568.0,megawatts
+2023,VA,Virginia,OBM,Other Biomass,298.9,megawatts
+2023,VA,Virginia,PET,Petroleum,737.2,megawatts
+2023,VA,Virginia,PETGT,Petroleum - GT,604.2,megawatts
+2023,VA,Virginia,PETIC,Petroleum - IC,133.0,megawatts
+2023,VA,Virginia,HPS,Pumped Storage,3253.1,megawatts
+2023,VA,Virginia,SOL,Solar,3658.6,megawatts
+2023,VA,Virginia,SOLPV,Solar - PV,3658.6,megawatts
+2023,VA,Virginia,WND,Wind,12.0,megawatts
+2023,VA,Virginia,WOO,Wood,496.7,megawatts
+2023,VT,Vermont,ALL,All,422.4,megawatts
+2023,TN,Tennessee,WOO,Wood,135.5,megawatts
+2023,TX,Texas,ALL,All,27114.8,megawatts
+2023,TX,Texas,BAT,Battery,11.5,megawatts
+2023,TX,Texas,COL,Coal,6436.0,megawatts
+2023,TX,Texas,HYC,Hydroelectric,707.9,megawatts
+2023,TX,Texas,NG,Natural Gas,19648.4,megawatts
+2023,TX,Texas,NGCC,Natural Gas - CC,6913.7,megawatts
+2023,TX,Texas,NGGT,Natural Gas - GT,3849.1,megawatts
+2023,TX,Texas,NGIC,Natural Gas - IC,835.8,megawatts
+2023,TX,Texas,NGST,Natural Gas - ST,8049.8,megawatts
+2023,TX,Texas,OT,Other,5.0,megawatts
+2023,TX,Texas,PET,Petroleum,72.3,megawatts
+2023,TX,Texas,PETIC,Petroleum - IC,8.3,megawatts
+2023,TX,Texas,PETST,Petroleum - ST,64.0,megawatts
+2023,TX,Texas,SOL,Solar,9.0,megawatts
+2023,TX,Texas,SOLPV,Solar - PV,9.0,megawatts
+2023,TX,Texas,WND,Wind,78.2,megawatts
+2023,TX,Texas,WOO,Wood,146.5,megawatts
+2023,TX,Texas,ALL,All,127894.9,megawatts
+2023,TX,Texas,BAT,Battery,3782.1,megawatts
+2023,TX,Texas,COL,Coal,10186.6,megawatts
+2023,TX,Texas,HYC,Hydroelectric,7.3,megawatts
+2023,TX,Texas,NG,Natural Gas,52457.0,megawatts
+2023,TX,Texas,NGCC,Natural Gas - CC,36322.3,megawatts
+2023,TX,Texas,NGGT,Natural Gas - GT,7864.5,megawatts
+2023,TX,Texas,NGIC,Natural Gas - IC,279.5,megawatts
+2023,TX,Texas,NGST,Natural Gas - ST,7990.7,megawatts
+2023,TX,Texas,NUC,Nuclear,4980.0,megawatts
+2023,TX,Texas,OT,Other,219.0,megawatts
+2023,TX,Texas,OBM,Other Biomass,43.9,megawatts
+2023,TX,Texas,OOG,Other Gas,177.1,megawatts
+2023,TX,Texas,PET,Petroleum,633.1,megawatts
+2023,TX,Texas,PETGT,Petroleum - GT,397.0,megawatts
+2023,OR,Oregon,NGGT,Natural Gas - GT,124.0,megawatts
+2023,OR,Oregon,NGIC,Natural Gas - IC,229.2,megawatts
+2023,OR,Oregon,OBM,Other Biomass,52.6,megawatts
+2023,OR,Oregon,PET,Petroleum,6.6,megawatts
+2023,OR,Oregon,PETIC,Petroleum - IC,6.6,megawatts
+2023,OR,Oregon,SOL,Solar,1010.7,megawatts
+2023,OR,Oregon,SOLPV,Solar - PV,1010.7,megawatts
+2023,OR,Oregon,WND,Wind,3976.5,megawatts
+2023,OR,Oregon,WOO,Wood,242.3,megawatts
+2023,PA,Pennsylvania,ALL,All,80.9,megawatts
+2023,PA,Pennsylvania,HYC,Hydroelectric,8.4,megawatts
+2023,PA,Pennsylvania,NG,Natural Gas,30.3,megawatts
+2023,PA,Pennsylvania,NGIC,Natural Gas - IC,30.3,megawatts
+2023,PA,Pennsylvania,PET,Petroleum,42.2,megawatts
+2023,PA,Pennsylvania,PETIC,Petroleum - IC,42.2,megawatts
+2023,VT,Vermont,BAT,Battery,9.0,megawatts
+2023,VT,Vermont,HYC,Hydroelectric,118.7,megawatts
+2023,VT,Vermont,OBM,Other Biomass,7.5,megawatts
+2023,VT,Vermont,PET,Petroleum,126.0,megawatts
+2023,VT,Vermont,PETGT,Petroleum - GT,118.8,megawatts
+2023,VT,Vermont,PETIC,Petroleum - IC,7.2,megawatts
+2023,VT,Vermont,SOL,Solar,39.0,megawatts
+2023,VT,Vermont,SOLPV,Solar - PV,39.0,megawatts
+2023,VT,Vermont,WND,Wind,70.2,megawatts
+2023,VT,Vermont,WOO,Wood,52.0,megawatts
+2023,VT,Vermont,ALL,All,433.3,megawatts
+2023,VT,Vermont,BAT,Battery,11.9,megawatts
+2023,CO,Colorado,NGST,Natural Gas - ST,408.0,megawatts
+2023,CO,Colorado,OT,Other,9.1,megawatts
+2023,CO,Colorado,OBM,Other Biomass,16.1,megawatts
+2023,CO,Colorado,OOG,Other Gas,3.0,megawatts
+2023,CO,Colorado,PET,Petroleum,177.5,megawatts
+2023,CO,Colorado,PETGT,Petroleum - GT,127.0,megawatts
+2023,CO,Colorado,PETIC,Petroleum - IC,50.5,megawatts
+2023,CO,Colorado,HPS,Pumped Storage,590.4,megawatts
+2023,CO,Colorado,SOL,Solar,2173.4,megawatts
+2023,CO,Colorado,SOLPV,Solar - PV,2173.4,megawatts
+2023,CO,Colorado,WND,Wind,5336.7,megawatts
+2023,CO,Colorado,WOO,Wood,12.6,megawatts
+2023,CT,Connecticut,ALL,All,153.4,megawatts
+2023,CT,Connecticut,HYC,Hydroelectric,9.0,megawatts
+2023,CT,Connecticut,NG,Natural Gas,88.7,megawatts
+2023,CT,Connecticut,NGGT,Natural Gas - GT,74.1,megawatts
+2023,CT,Connecticut,NGOTH,Natural Gas - OTH,14.6,megawatts
+2023,CT,Connecticut,PET,Petroleum,53.5,megawatts
+2023,CT,Connecticut,PETIC,Petroleum - IC,53.5,megawatts
+2023,CT,Connecticut,SOL,Solar,2.2,megawatts
+2023,CT,Connecticut,SOLPV,Solar - PV,2.2,megawatts
+2023,CT,Connecticut,ALL,All,9782.5,megawatts
+2023,CT,Connecticut,BAT,Battery,1.6,megawatts
+2023,CT,Connecticut,HYC,Hydroelectric,110.2,megawatts
+2023,CT,Connecticut,NG,Natural Gas,4975.1,megawatts
+2023,CT,Connecticut,NGCC,Natural Gas - CC,3923.0,megawatts
+2023,CT,Connecticut,NGGT,Natural Gas - GT,509.9,megawatts
+2023,CT,Connecticut,NGIC,Natural Gas - IC,15.7,megawatts
+2023,CT,Connecticut,NGOTH,Natural Gas - OTH,69.4,megawatts
+2023,CT,Connecticut,NGST,Natural Gas - ST,457.1,megawatts
+2023,CT,Connecticut,NUC,Nuclear,2081.2,megawatts
+2023,CT,Connecticut,OBM,Other Biomass,102.1,megawatts
+2023,CT,Connecticut,PET,Petroleum,2155.2,megawatts
+2023,CT,Connecticut,PETGT,Petroleum - GT,895.7,megawatts
+2023,CT,Connecticut,PETIC,Petroleum - IC,16.9,megawatts
+2023,CT,Connecticut,PETST,Petroleum - ST,1242.6,megawatts
+2023,CT,Connecticut,HPS,Pumped Storage,29.4,megawatts
+2023,CT,Connecticut,SOL,Solar,285.2,megawatts
+2023,CT,Connecticut,SOLPV,Solar - PV,285.2,megawatts
+2023,CT,Connecticut,WND,Wind,5.0,megawatts
+2023,CT,Connecticut,WOO,Wood,37.5,megawatts
+2023,CT,Connecticut,ALL,All,9935.9,megawatts
+2023,CT,Connecticut,BAT,Battery,1.6,megawatts
+2023,CT,Connecticut,HYC,Hydroelectric,119.2,megawatts
+2023,CT,Connecticut,NG,Natural Gas,5063.8,megawatts
+2023,CT,Connecticut,NGCC,Natural Gas - CC,3923.0,megawatts
+2023,CT,Connecticut,NGGT,Natural Gas - GT,584.0,megawatts
+2023,CT,Connecticut,NGIC,Natural Gas - IC,15.7,megawatts
+2023,CT,Connecticut,NGOTH,Natural Gas - OTH,84.0,megawatts
+2023,CT,Connecticut,NGST,Natural Gas - ST,457.1,megawatts
+2023,CT,Connecticut,NUC,Nuclear,2081.2,megawatts
+2023,CT,Connecticut,OBM,Other Biomass,102.1,megawatts
+2023,CT,Connecticut,PET,Petroleum,2208.7,megawatts
+2023,CT,Connecticut,PETGT,Petroleum - GT,895.7,megawatts
+2023,CT,Connecticut,PETIC,Petroleum - IC,70.4,megawatts
+2023,CT,Connecticut,PETST,Petroleum - ST,1242.6,megawatts
+2023,CT,Connecticut,HPS,Pumped Storage,29.4,megawatts
+2023,CT,Connecticut,SOL,Solar,287.4,megawatts
+2023,CT,Connecticut,SOLPV,Solar - PV,287.4,megawatts
+2023,CT,Connecticut,WND,Wind,5.0,megawatts
+2023,CT,Connecticut,WOO,Wood,37.5,megawatts
+2023,DC,District of Columbia,ALL,All,2.0,megawatts
+2023,DC,District of Columbia,SOL,Solar,2.0,megawatts
+2023,DC,District of Columbia,SOLPV,Solar - PV,2.0,megawatts
+2023,DC,District of Columbia,ALL,All,50.2,megawatts
+2023,DC,District of Columbia,NG,Natural Gas,20.6,megawatts
+2023,DC,District of Columbia,NGGT,Natural Gas - GT,20.6,megawatts
+2023,DC,District of Columbia,OBM,Other Biomass,12.0,megawatts
+2023,PA,Pennsylvania,ALL,All,48445.2,megawatts
+2023,PA,Pennsylvania,BAT,Battery,34.6,megawatts
+2023,PA,Pennsylvania,COL,Coal,6008.7,megawatts
+2023,PA,Pennsylvania,HYC,Hydroelectric,921.1,megawatts
+2023,PA,Pennsylvania,NG,Natural Gas,26827.0,megawatts
+2023,PA,Pennsylvania,NGCC,Natural Gas - CC,19054.8,megawatts
+2023,PA,Pennsylvania,NGGT,Natural Gas - GT,1898.3,megawatts
+2023,PA,Pennsylvania,NGIC,Natural Gas - IC,226.8,megawatts
+2023,PA,Pennsylvania,NGST,Natural Gas - ST,5647.1,megawatts
+2023,PA,Pennsylvania,NUC,Nuclear,9093.2,megawatts
+2023,PA,Pennsylvania,OT,Other,20.0,megawatts
+2023,PA,Pennsylvania,OBM,Other Biomass,343.0,megawatts
+2023,PA,Pennsylvania,OOG,Other Gas,85.9,megawatts
+2023,PA,Pennsylvania,PET,Petroleum,1297.9,megawatts
+2023,PA,Pennsylvania,PETGT,Petroleum - GT,1233.2,megawatts
+2023,PA,Pennsylvania,PETIC,Petroleum - IC,64.7,megawatts
+2023,PA,Pennsylvania,HPS,Pumped Storage,1491.5,megawatts
+2023,PA,Pennsylvania,SOL,Solar,689.5,megawatts
+2023,PA,Pennsylvania,SOLPV,Solar - PV,689.5,megawatts
+2023,PA,Pennsylvania,WND,Wind,1552.6,megawatts
+2023,PA,Pennsylvania,WOO,Wood,80.2,megawatts
+2023,PA,Pennsylvania,ALL,All,48526.1,megawatts
+2023,PA,Pennsylvania,BAT,Battery,34.6,megawatts
+2023,PA,Pennsylvania,COL,Coal,6008.7,megawatts
+2023,PA,Pennsylvania,HYC,Hydroelectric,929.5,megawatts
+2023,PA,Pennsylvania,NG,Natural Gas,26857.3,megawatts
+2023,PA,Pennsylvania,NGCC,Natural Gas - CC,19054.8,megawatts
+2023,PA,Pennsylvania,NGGT,Natural Gas - GT,1898.3,megawatts
+2023,PA,Pennsylvania,NGIC,Natural Gas - IC,257.1,megawatts
+2023,PA,Pennsylvania,NGST,Natural Gas - ST,5647.1,megawatts
+2023,PA,Pennsylvania,NUC,Nuclear,9093.2,megawatts
+2023,PA,Pennsylvania,OT,Other,20.0,megawatts
+2023,PA,Pennsylvania,OBM,Other Biomass,343.0,megawatts
+2023,PA,Pennsylvania,OOG,Other Gas,85.9,megawatts
+2023,PA,Pennsylvania,PET,Petroleum,1340.1,megawatts
+2023,PA,Pennsylvania,PETGT,Petroleum - GT,1233.2,megawatts
+2023,PA,Pennsylvania,PETIC,Petroleum - IC,106.9,megawatts
+2023,PA,Pennsylvania,HPS,Pumped Storage,1491.5,megawatts
+2023,PA,Pennsylvania,SOL,Solar,689.5,megawatts
+2023,PA,Pennsylvania,SOLPV,Solar - PV,689.5,megawatts
+2023,PA,Pennsylvania,WND,Wind,1552.6,megawatts
+2023,PA,Pennsylvania,WOO,Wood,80.2,megawatts
+2023,RI,Rhode Island,ALL,All,7.1,megawatts
+2023,RI,Rhode Island,PET,Petroleum,7.1,megawatts
+2023,RI,Rhode Island,PETIC,Petroleum - IC,7.1,megawatts
+2023,RI,Rhode Island,ALL,All,2281.4,megawatts
+2023,RI,Rhode Island,BAT,Battery,3.0,megawatts
+2023,RI,Rhode Island,HYC,Hydroelectric,2.7,megawatts
+2023,RI,Rhode Island,NG,Natural Gas,1773.0,megawatts
+2023,RI,Rhode Island,NGCC,Natural Gas - CC,1735.2,megawatts
+2023,RI,Rhode Island,NGGT,Natural Gas - GT,12.4,megawatts
+2023,RI,Rhode Island,NGIC,Natural Gas - IC,14.5,megawatts
+2023,RI,Rhode Island,NGST,Natural Gas - ST,10.9,megawatts
+2023,RI,Rhode Island,OBM,Other Biomass,40.1,megawatts
+2023,RI,Rhode Island,SOL,Solar,385.3,megawatts
+2023,RI,Rhode Island,SOLPV,Solar - PV,385.3,megawatts
+2023,RI,Rhode Island,WND,Wind,77.3,megawatts
+2023,RI,Rhode Island,ALL,All,2288.5,megawatts
+2023,RI,Rhode Island,BAT,Battery,3.0,megawatts
+2023,RI,Rhode Island,HYC,Hydroelectric,2.7,megawatts
+2023,RI,Rhode Island,NG,Natural Gas,1773.0,megawatts
+2023,RI,Rhode Island,NGCC,Natural Gas - CC,1735.2,megawatts
+2023,RI,Rhode Island,NGGT,Natural Gas - GT,12.4,megawatts
+2023,RI,Rhode Island,NGIC,Natural Gas - IC,14.5,megawatts
+2023,RI,Rhode Island,NGST,Natural Gas - ST,10.9,megawatts
+2023,RI,Rhode Island,OBM,Other Biomass,40.1,megawatts
+2023,RI,Rhode Island,PET,Petroleum,7.1,megawatts
+2023,RI,Rhode Island,PETIC,Petroleum - IC,7.1,megawatts
+2023,RI,Rhode Island,SOL,Solar,385.3,megawatts
+2023,RI,Rhode Island,SOLPV,Solar - PV,385.3,megawatts
+2023,RI,Rhode Island,WND,Wind,77.3,megawatts
+2023,SC,South Carolina,ALL,All,21393.8,megawatts
+2023,SC,South Carolina,COL,Coal,4749.0,megawatts
+2023,SC,South Carolina,HYC,Hydroelectric,1262.7,megawatts
+2023,SC,South Carolina,NG,Natural Gas,5583.9,megawatts
+2023,SC,South Carolina,NGCC,Natural Gas - CC,3166.0,megawatts
+2023,SC,South Carolina,NGGT,Natural Gas - GT,1657.9,megawatts
+2023,DC,District of Columbia,SOL,Solar,17.6,megawatts
+2023,DC,District of Columbia,SOLPV,Solar - PV,17.6,megawatts
+2023,DC,District of Columbia,ALL,All,52.2,megawatts
+2023,DC,District of Columbia,NG,Natural Gas,20.6,megawatts
+2023,DC,District of Columbia,NGGT,Natural Gas - GT,20.6,megawatts
+2023,DC,District of Columbia,OBM,Other Biomass,12.0,megawatts
+2023,DC,District of Columbia,SOL,Solar,19.6,megawatts
+2023,DC,District of Columbia,SOLPV,Solar - PV,19.6,megawatts
+2023,DE,Delaware,ALL,All,101.9,megawatts
+2023,DE,Delaware,NG,Natural Gas,98.0,megawatts
+2023,DE,Delaware,NGGT,Natural Gas - GT,98.0,megawatts
+2023,DE,Delaware,SOL,Solar,3.9,megawatts
+2023,DE,Delaware,SOLPV,Solar - PV,3.9,megawatts
+2023,DE,Delaware,ALL,All,3193.6,megawatts
+2023,DE,Delaware,COL,Coal,410.0,megawatts
+2023,DE,Delaware,NG,Natural Gas,2435.8,megawatts
+2023,DE,Delaware,NGCC,Natural Gas - CC,1496.0,megawatts
+2023,DE,Delaware,NGGT,Natural Gas - GT,216.0,megawatts
+2023,DE,Delaware,NGOTH,Natural Gas - OTH,28.8,megawatts
+2023,DE,Delaware,NGST,Natural Gas - ST,695.0,megawatts
+2023,DE,Delaware,OBM,Other Biomass,14.2,megawatts
+2023,DE,Delaware,OOG,Other Gas,135.0,megawatts
+2023,DE,Delaware,PET,Petroleum,111.1,megawatts
+2023,DE,Delaware,PETGT,Petroleum - GT,111.1,megawatts
+2023,DE,Delaware,SOL,Solar,85.5,megawatts
+2023,DE,Delaware,SOLPV,Solar - PV,85.5,megawatts
+2023,DE,Delaware,WND,Wind,2.0,megawatts
+2023,DE,Delaware,ALL,All,3295.5,megawatts
+2023,DE,Delaware,COL,Coal,410.0,megawatts
+2023,DE,Delaware,NG,Natural Gas,2533.8,megawatts
+2023,DE,Delaware,NGCC,Natural Gas - CC,1496.0,megawatts
+2023,DE,Delaware,NGGT,Natural Gas - GT,314.0,megawatts
+2023,DE,Delaware,NGOTH,Natural Gas - OTH,28.8,megawatts
+2023,DE,Delaware,NGST,Natural Gas - ST,695.0,megawatts
+2023,DE,Delaware,OBM,Other Biomass,14.2,megawatts
+2023,DE,Delaware,OOG,Other Gas,135.0,megawatts
+2023,DE,Delaware,PET,Petroleum,111.1,megawatts
+2023,DE,Delaware,PETGT,Petroleum - GT,111.1,megawatts
+2023,DE,Delaware,SOL,Solar,89.4,megawatts
+2023,DE,Delaware,SOLPV,Solar - PV,89.4,megawatts
+2023,DE,Delaware,WND,Wind,2.0,megawatts
+2023,FL,Florida,ALL,All,63158.9,megawatts
+2023,FL,Florida,BAT,Battery,555.7,megawatts
+2023,FL,Florida,COL,Coal,3989.7,megawatts
+2023,FL,Florida,HYC,Hydroelectric,43.5,megawatts
+2023,FL,Florida,NG,Natural Gas,45939.2,megawatts
+2023,FL,Florida,NGCC,Natural Gas - CC,34286.5,megawatts
+2023,FL,Florida,NGGT,Natural Gas - GT,6521.1,megawatts
+2023,FL,Florida,NGIC,Natural Gas - IC,141.7,megawatts
+2023,FL,Florida,NGST,Natural Gas - ST,4989.9,megawatts
+2023,FL,Florida,NUC,Nuclear,3666.0,megawatts
+2023,FL,Florida,OBM,Other Biomass,3.0,megawatts
+2023,FL,Florida,PET,Petroleum,1608.9,megawatts
+2023,FL,Florida,PETGT,Petroleum - GT,1513.5,megawatts
+2023,FL,Florida,PETIC,Petroleum - IC,95.4,megawatts
+2023,FL,Florida,SOL,Solar,7250.4,megawatts
+2023,FL,Florida,SOLPV,Solar - PV,7250.4,megawatts
+2023,FL,Florida,WOO,Wood,102.5,megawatts
+2023,FL,Florida,ALL,All,5564.0,megawatts
+2023,FL,Florida,BAT,Battery,5.0,megawatts
+2023,FL,Florida,NG,Natural Gas,3796.1,megawatts
+2023,FL,Florida,NGCC,Natural Gas - CC,1456.5,megawatts
+2023,FL,Florida,NGGT,Natural Gas - GT,2269.9,megawatts
+2023,FL,Florida,NGIC,Natural Gas - IC,33.7,megawatts
+2023,FL,Florida,NGST,Natural Gas - ST,36.0,megawatts
+2023,FL,Florida,OT,Other,312.9,megawatts
+2023,FL,Florida,OBM,Other Biomass,628.4,megawatts
+2023,FL,Florida,PET,Petroleum,2.0,megawatts
+2023,FL,Florida,PETIC,Petroleum - IC,2.0,megawatts
+2023,FL,Florida,SOL,Solar,551.9,megawatts
+2023,FL,Florida,SOLPV,Solar - PV,551.9,megawatts
+2023,SC,South Carolina,NGST,Natural Gas - ST,760.0,megawatts
+2023,SC,South Carolina,NUC,Nuclear,6600.3,megawatts
+2023,SC,South Carolina,OBM,Other Biomass,30.1,megawatts
+2023,TX,Texas,PETIC,Petroleum - IC,172.3,megawatts
+2023,TX,Texas,PETST,Petroleum - ST,63.8,megawatts
+2023,TX,Texas,SOL,Solar,14997.2,megawatts
+2023,TX,Texas,SOLPV,Solar - PV,14997.2,megawatts
+2023,TX,Texas,WND,Wind,40248.9,megawatts
+2023,TX,Texas,WOO,Wood,162.7,megawatts
+2023,TX,Texas,ALL,All,155009.7,megawatts
+2023,TX,Texas,BAT,Battery,3793.6,megawatts
+2023,TX,Texas,COL,Coal,16622.6,megawatts
+2023,TX,Texas,HYC,Hydroelectric,715.2,megawatts
+2023,TX,Texas,NG,Natural Gas,72105.4,megawatts
+2023,TX,Texas,NGCC,Natural Gas - CC,43236.0,megawatts
+2023,TX,Texas,NGGT,Natural Gas - GT,11713.6,megawatts
+2023,TX,Texas,NGIC,Natural Gas - IC,1115.3,megawatts
+2023,TX,Texas,NGST,Natural Gas - ST,16040.5,megawatts
+2023,TX,Texas,NUC,Nuclear,4980.0,megawatts
+2023,TX,Texas,OT,Other,224.0,megawatts
+2023,TX,Texas,OBM,Other Biomass,43.9,megawatts
+2023,TX,Texas,OOG,Other Gas,177.1,megawatts
+2023,TX,Texas,PET,Petroleum,705.4,megawatts
+2023,TX,Texas,PETGT,Petroleum - GT,397.0,megawatts
+2023,TX,Texas,PETIC,Petroleum - IC,180.6,megawatts
+2023,TX,Texas,PETST,Petroleum - ST,127.8,megawatts
+2023,TX,Texas,SOL,Solar,15006.2,megawatts
+2023,TX,Texas,SOLPV,Solar - PV,15006.2,megawatts
+2023,TX,Texas,WND,Wind,40327.1,megawatts
+2023,TX,Texas,WOO,Wood,309.2,megawatts
+2023,US,United States,ALL,All,616662.0,megawatts
+2023,US,United States,BAT,Battery,1818.6,megawatts
+2023,US,United States,COL,Coal,139158.0,megawatts
+2023,US,United States,GEO,Geothermal,158.5,megawatts
